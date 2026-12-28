@@ -1,0 +1,742 @@
+<!DOCTYPE html><html lang="fr" data-l="fr"><head><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Travail restant à faire</title><link rel="icon" type="image/svg+xml" href="../favicon.svg"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><meta name="theme-color" content="#257de0"><style>code{overflow-wrap:anywhere}
+:root{--bg:#fcfcfb;--ink:#1c1c1a;--mu:#62615c;--line:#dddcd6;--s1:#257de0;--s2:#f47230;--s3:#00b894;--soft:#f1f0ec}
+@media(prefers-color-scheme:dark){:root{--bg:#1a1a19;--ink:#efeee9;--mu:#a9a79f;--line:#3a3936;--s1:#338ced;--s2:#e76624;--s3:#00a888;--soft:#262624}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Times New Roman",serif}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);font:14px system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:4px 14px;padding:10px 16px;align-items:center}nav .ln{display:flex;flex-wrap:wrap;gap:4px 14px}
+nav a{color:var(--mu);text-decoration:none}nav a.on{color:var(--ink);font-weight:600}nav button{margin-left:auto;font:inherit;padding:5px 12px;border:1px solid var(--line);border-radius:6px;background:var(--soft);color:var(--ink);cursor:pointer}
+main{max-width:780px;margin:0 auto;padding:28px 18px 80px}h1{font-size:1.9em;line-height:1.25}h2{margin-top:2em;font-size:1.35em}h3{margin-top:1.5em;font-size:1.08em}
+a{color:var(--s1)}.mu,figcaption,.refs{color:var(--mu);font-size:.86em}.refs li{margin:.45em 0;overflow-wrap:anywhere}blockquote{margin:1em 0;padding:.2em 1em;border-left:3px solid var(--line);color:var(--mu)}
+figure{margin:1.8em 0}svg{width:100%;height:auto;font:13px system-ui,sans-serif}svg text{fill:var(--mu)}svg .v{fill:var(--ink)}.gr{stroke:var(--line)}.ax{stroke:var(--mu)}.m:hover path,.m:hover circle{opacity:.75}
+.leg{font:13px system-ui,sans-serif;display:flex;gap:16px;flex-wrap:wrap;color:var(--mu);margin-bottom:8px}.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font:14px/1.45 system-ui,sans-serif;margin:1em 0}th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.q{display:inline-block;width:28px;text-align:center;border-radius:4px;padding:2px 0}.q0{background:var(--soft)}.q1{background:#cde2fb;color:#111}.q2{background:#86b6ef;color:#111}.q3{background:#1c5cab;color:#fff}
+.it{border-bottom:1px solid var(--line);padding:4px 0}.it p{margin:.5em 0}.note{background:var(--soft);padding:10px 14px;border-radius:6px;font-size:.92em}
+.abs{border:1px solid var(--line);border-left:4px solid var(--s1);border-radius:10px;background:var(--soft);padding:4px 20px 8px;margin:1.6em 0}.abs :is(h2,h3,h4,h5,h6){margin:.8em 0 .2em;font-size:1.05em}
+.tm{color:var(--mu);font:14px system-ui,sans-serif;margin:-.4em 0 1em}.toc{border:1px solid var(--line);border-radius:10px;padding:0 16px;margin:1.2em 0;font:15px/1.5 system-ui,sans-serif}.toc summary{cursor:pointer;font-weight:600;padding:12px 0}.toc ol{list-style:none;margin:0 0 12px;padding:0}.toc li{margin:0}.toc li a{display:block;padding:6px 0;text-decoration:none}.toc .l3 a{padding-left:16px;color:var(--mu)}
+.pn{display:flex;gap:12px;justify-content:space-between;margin-top:3em;font:15px/1.4 system-ui,sans-serif}.pn a{flex:1;border:1px solid var(--line);border-radius:10px;padding:12px 16px;text-decoration:none}.pn a:last-child:not(:first-child){text-align:right}
+#pg{position:fixed;top:0;left:0;height:3px;width:0;background:var(--s1);z-index:3}:is(h2,h3,h4,h5){scroll-margin-top:64px}.sv{overflow-x:auto}
+nav .bt{margin-left:auto;display:flex;gap:6px}nav .bt button{margin:0}
+@media(max-width:700px){body{font-size:18px}nav{flex-wrap:nowrap;padding:8px 12px;gap:10px}nav .ln{display:flex;flex-wrap:nowrap;min-width:0;flex:1 1 0;gap:4px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}nav .ln a{padding:8px 8px}nav button{min-height:40px}main{padding:18px 16px 70px}h1{font-size:1.5em}.abs{padding:2px 14px 6px}.sv svg{min-width:600px}.tw table{min-width:480px}.pn{flex-direction:column}.pn a:last-child:not(:first-child){text-align:left}}
+.bs{white-space:nowrap}.pf,.pb{display:inline-block;font:600 .64em/1 system-ui,sans-serif;vertical-align:.2em;margin-left:4px;padding:5px 7px;border:1px solid var(--line);border-radius:6px;text-decoration:none;background:var(--soft)}.pb{font-size:.82em;padding:7px 12px;vertical-align:baseline;border-color:var(--s1)}
+.td{font:600 .8em/1.2 system-ui,sans-serif;padding:2px 7px;border-radius:6px;border:1px dashed var(--s2);color:var(--ink);text-decoration:none;white-space:nowrap}
+.vw{padding:0;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);width:min(900px,96vw);height:min(92dvh,1100px);max-width:none;max-height:none;font:16px/1.5 system-ui,sans-serif;overflow:hidden}.vw[open]{display:flex;flex-direction:column}.vw::backdrop{background:#000a}
+.vw button,.vw .of{font:inherit;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:var(--ink);cursor:pointer;text-decoration:none}.vh,.tabs,.bar{display:flex;gap:8px;align-items:center;padding:10px 12px}.vh{border-bottom:1px solid var(--line)}.sw{display:flex;gap:6px;margin-right:auto}.vw .on{background:var(--ink);color:var(--bg)}.tabs{overflow-x:auto;white-space:nowrap;border-bottom:1px solid var(--line)}
+.vb{flex:1;min-height:0;overflow:auto;padding:0 14px 20px;position:relative}.vb blockquote{font:1.08em/1.6 Georgia,serif;color:var(--ink);border-left:4px solid var(--s2);margin:.8em 0}.sp{font-size:.86em;font-weight:600;margin:.3em 0}.sp.rel{color:var(--mu)}.crop{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#fff}.see{margin:10px 0 18px}
+.pgw{position:relative;background:#fff;margin:0 auto}.pgw img,.pgw canvas{display:block;width:100%;height:auto}.hl,.bx{position:absolute;pointer-events:none}.hl{background:#ffe066;mix-blend-mode:multiply}.bx{border:2px solid #e8590c;border-radius:4px}.hold{overflow-x:auto}.bar{position:sticky;top:0;z-index:1;background:var(--bg);padding:8px 0;flex-wrap:wrap}.bar input{width:4.5em;font:inherit;min-height:40px;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+@media print{.toc,.pn,#pg,.pf,.pb,.vw{display:none}}
+html[data-l=fr] [data-lang=en],html[data-l=en] [data-lang=fr]{display:none}@media print{nav{display:none}}</style></head><body><div id="pg"></div><nav><div class="ln"><a href="../index.html"><span data-lang="fr">Accueil</span><span data-lang="en">Home</span></a><a href="../start-here.html"><span data-lang="fr">Débuter</span><span data-lang="en">Start here</span></a><a href="../state-of-the-art.html"><span data-lang="fr">État de l'art</span><span data-lang="en">State of the art</span></a><a href="../references/inventory.html"><span data-lang="fr">Inventaire</span><span data-lang="en">Inventory</span></a><a href="../plan/research-plan.html"><span data-lang="fr">Plan</span><span data-lang="en">Plan</span></a><a href="../plan/submission-plan.html"><span data-lang="fr">Soumission</span><span data-lang="en">Submission</span></a><a href="../plan/to-do.html" class=on><span data-lang="fr">À faire</span><span data-lang="en">To do</span></a><a href="../plan/model-papers.html"><span data-lang="fr">Modèles</span><span data-lang="en">Models</span></a><a href="../papers/paper-1-literature.html"><span data-lang="fr">Article 1</span><span data-lang="en">Paper 1</span></a><a href="../papers/paper-2-policy.html"><span data-lang="fr">Article 2</span><span data-lang="en">Paper 2</span></a><a href="../papers/paper-3-portals.html"><span data-lang="fr">Article 3</span><span data-lang="en">Paper 3</span></a><a href="../papers/paper-4-trust.html"><span data-lang="fr">Article 4</span><span data-lang="en">Paper 4</span></a><a href="../papers/paper-5-citizen-voice.html"><span data-lang="fr">Article 5</span><span data-lang="en">Paper 5</span></a><a href="../thesis/thesis.html"><span data-lang="fr">Thèse</span><span data-lang="en">Thesis</span></a></div><div class="bt"><button id="a" aria-label="Text size">A+</button><button id="t">English</button></div></nav><main><article data-lang="fr" lang="fr"><h1>Travail restant à faire</h1><p class="tm">Lecture : environ 27 min</p><details class="toc"><summary>Sommaire</summary><ol><li class="l2"><a href="#fr-1">Vue d'ensemble</a></li><li class="l2"><a href="#fr-2">A. Lectures et documents</a></li><li class="l3"><a href="#T1-fr">T1. Lire intégralement les travaux cités</a></li><li class="l3"><a href="#T2-fr">T2. Télécharger les PDF manquants</a></li><li class="l3"><a href="#T3-fr">T3. Obtenir les textes encore manquants</a></li><li class="l2"><a href="#fr-6">B. Codage et vérifications par des personnes</a></li><li class="l3"><a href="#T4-fr">T4. Vérification humaine des 89 poids et des citations juridiques</a></li><li class="l3"><a href="#T5-fr">T5. Codage humain des avis d'applications</a></li><li class="l3"><a href="#T6-fr">T6. Codage humain des portails et visite de ceux qui n'ont pas été lus</a></li><li class="l3"><a href="#T7-fr">T7. Codage humain de 200 résumés et de 20 articles complets</a></li><li class="l2"><a href="#fr-11">C. Avis et règles</a></li><li class="l3"><a href="#T8-fr">T8. Avis éthique sur les avis d'applications</a></li><li class="l3"><a href="#T9-fr">T9. Avis juridique sur notre lecture des lois</a></li><li class="l3"><a href="#T10-fr">T10. Relecture par la direction de thèse et décision de fusion</a></li><li class="l3"><a href="#T11-fr">T11. Règles de l'école doctorale</a></li><li class="l2"><a href="#fr-16">D. Rédaction et soumission</a></li><li class="l3"><a href="#T12-fr">T12. Réécrire avec vos mots et déclarer l'usage de l'IA</a></li><li class="l3"><a href="#T13-fr">T13. Mettre chaque article au format de sa revue</a></li><li class="l3"><a href="#T14-fr">T14. Confirmer les chiffres des revues</a></li><li class="l2"><a href="#fr-20">E. Compléter la thèse</a></li><li class="l3"><a href="#T15-fr">T15. Écrire la partie épistémologique</a></li><li class="l3"><a href="#T16-fr">T16. Comparer PACTE aux grands cadres sur l'IA</a></li><li class="l3"><a href="#T17-fr">T17. Ajouter les pages institutionnelles</a></li><li class="l2"><a href="#fr-24">F. Preuves plus solides et études suivantes</a></li><li class="l3"><a href="#T18-fr">T18. Ajouter les données d'Arab Barometer et de l'ANRT</a></li><li class="l3"><a href="#T19-fr">T19. Lire le portail de la sécurité sociale et interroger la CNSS sur sa connexion</a></li><li class="l3"><a href="#T20-fr">T20. Valider les planchers de PACTE</a></li><li class="l3"><a href="#T21-fr">T21. Études complémentaires</a></li><li class="l3"><a href="#T22-fr">T22. Interroger Afrobarometer sur les numéros d'enquêteur, les codes de zone et le terrain</a></li></ol></details>
+<p>Cette page réunit tout le travail en suspens sur les cinq articles et la thèse. Les autres pages décrivent ce qui a été fait et ses limites, et renvoient ici pour ce qui manque. Les numéros des tâches sont fixes : on peut les citer dans un message ou une réunion.</p>
+<h2 id="fr-1">Vue d'ensemble</h2>
+<p>« Avant soumission » signifie que l'article ou la thèse ne devrait pas partir sans cela. « Renforce » signifie utile mais non bloquant. « Plus tard » signifie après les versions actuelles.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tâche</th>
+<th>Travail</th>
+<th>Concerne</th>
+<th>Priorité</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T1-fr">À faire T1</a></td>
+<td>Lire intégralement les travaux cités</td>
+<td>Tous les articles, thèse</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T2-fr">À faire T2</a></td>
+<td>Télécharger les PDF manquants</td>
+<td>Tous les articles, thèse</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T3-fr">À faire T3</a></td>
+<td>Obtenir les textes encore manquants</td>
+<td>Article 2, thèse</td>
+<td>Renforce</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T4-fr">À faire T4</a></td>
+<td>Vérification humaine des 89 poids et des citations juridiques</td>
+<td>Article 2</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T5-fr">À faire T5</a></td>
+<td>Codage humain des avis de deux applications</td>
+<td>Article 5</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T6-fr">À faire T6</a></td>
+<td>Codage humain des portails et visite de ceux qui n'ont pas été lus</td>
+<td>Article 3</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T7-fr">À faire T7</a></td>
+<td>Codage humain de 200 résumés et de 20 articles complets</td>
+<td>Article 1</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T8-fr">À faire T8</a></td>
+<td>Avis éthique sur les avis d'applications</td>
+<td>Article 5</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T9-fr">À faire T9</a></td>
+<td>Avis juridique sur notre lecture des lois</td>
+<td>Article 2, thèse</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T10-fr">À faire T10</a></td>
+<td>Relecture par la direction de thèse et décision de fusion</td>
+<td>Tous les articles, thèse</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T11-fr">À faire T11</a></td>
+<td>Règles de l'école doctorale</td>
+<td>Thèse, choix des revues</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T12-fr">À faire T12</a></td>
+<td>Réécrire avec vos mots et déclarer l'usage de l'IA</td>
+<td>Tous les articles, thèse</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T13-fr">À faire T13</a></td>
+<td>Mettre chaque article au format de sa revue</td>
+<td>Tous les articles</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T14-fr">À faire T14</a></td>
+<td>Confirmer les chiffres des revues</td>
+<td>Tous les articles</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T15-fr">À faire T15</a></td>
+<td>Écrire la partie épistémologique</td>
+<td>Thèse</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T16-fr">À faire T16</a></td>
+<td>Comparer PACTE aux grands cadres sur l'IA</td>
+<td>Thèse</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T17-fr">À faire T17</a></td>
+<td>Ajouter les pages institutionnelles</td>
+<td>Thèse</td>
+<td>Avant soumission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T18-fr">À faire T18</a></td>
+<td>Ajouter les données d'Arab Barometer et de l'ANRT</td>
+<td>Articles 4 et 5</td>
+<td>Renforce</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T19-fr">À faire T19</a></td>
+<td>Lire le portail de la sécurité sociale et interroger la CNSS sur sa connexion</td>
+<td>Articles 3 et 5, thèse</td>
+<td>Renforce</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T20-fr">À faire T20</a></td>
+<td>Valider les planchers de PACTE</td>
+<td>Thèse</td>
+<td>Plus tard</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T21-fr">À faire T21</a></td>
+<td>Études complémentaires</td>
+<td>Thèse, sixième article possible</td>
+<td>Plus tard</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T22-fr">À faire T22</a></td>
+<td>Interroger Afrobarometer sur les numéros d'enquêteur, les codes de zone et le terrain</td>
+<td>Article 4, thèse</td>
+<td>Avant soumission</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="fr-2">A. Lectures et documents</h2>
+<h3 id="T1-fr">T1. Lire intégralement les travaux cités</h3>
+<p><strong>Quoi faire.</strong> Lire en entier les articles centraux et vérifier chaque citation dans son contexte. Commencer par les travaux cités sans PDF détenu (la liste est dans <a class="td" href="../plan/to-do.html#T2-fr">À faire T2</a>) :</p>
+<ul>
+<li>les travaux sur les enquêteurs de l'article 4 : deux ne sont pas détenus, et le plus proche sur les coefficients de régression (<a href="https://doi.org/10.1093/jssam/smy007">10.1093/jssam/smy007</a>) a été obtenu tardivement et lu seulement en partie ;</li>
+<li>les cinq travaux de l'article 5 qui ne sont pas détenus, indiqués dans sa section 7 ;</li>
+<li>l'article de 2024 sur la régulation de l'IA au Maroc cité dans l'article 2 (<a href="https://doi.org/10.21202/jdtl.2024.23">10.21202/jdtl.2024.23</a>), obtenu tardivement et lu seulement en partie ;</li>
+<li>les 18 travaux ajoutés après la première relecture interne ;</li>
+<li>les trois revues antérieures auxquelles l'article 1 se compare, qui font partie de ces 18.</li>
+</ul>
+<p>Des lectures manquent aussi à la bibliothèque :</p>
+<ul>
+<li>pour l'article 4, les travaux plus larges sur la variance due aux enquêteurs et sur les protocoles qui affectent les enquêteurs au hasard, et le document de travail 2024 de la Banque mondiale sur la confiance au Maroc ;</li>
+<li>pour l'article 5, des travaux sur l'identité numérique et l'exclusion dans les pays en développement ;</li>
+<li>pour l'article 3, des travaux sur la profondeur des liens et sur la façon dont les visiteurs trouvent les pages. Ce manque est en partie comblé : Kautto et Henttonen 2017 (<a href="https://doi.org/10.7577/ta.1968">10.7577/ta.1968</a>) et Masood et al. 2025 (<a href="https://doi.org/10.1145/3733802.3764046">10.1145/3733802.3764046</a>) ont été ajoutés et lus par un modèle d'IA. Glassey 2005 (<a href="https://doi.org/10.1300/j399v01n04_02">10.1300/j399v01n04_02</a>) n'a pas été lu et n'est plus cité. DiMaggio et Powell 1983 (<a href="https://doi.org/10.2307/2095101">10.2307/2095101</a>) est cité, mais n'est ni détenu ni lu en entier.</li>
+</ul>
+<p><strong>Pourquoi.</strong> La plupart de ces travaux n'ont été lus que par leur résumé, et certains seulement par leur titre. Les articles ne les utilisent pas au-delà. Vous devez pouvoir défendre chaque citation.</p>
+<p><strong>Où.</strong> <a href="../state-of-the-art.html">État de l'art</a>, <a href="../papers/paper-1-literature.html">article 1</a>, section 2.4, <a href="../papers/paper-2-policy.html">article 2</a>, section 1, <a href="../papers/paper-3-portals.html">article 3</a>, sections 2.3 et 2.4, <a href="../papers/paper-4-trust.html">article 4</a>, sections 2.2, 2.3 et 6, <a href="../papers/paper-5-citizen-voice.html">article 5</a>, sections 2 et 7, et <a href="../thesis/thesis.html">thèse</a>.</p>
+<p><strong>Terminé quand.</strong> Chaque travail cité a été lu en entier et chaque affirmation qui s'y rattache a été vérifiée.</p>
+<h3 id="T2-fr">T2. Télécharger les PDF manquants</h3>
+<p><strong>Quoi faire.</strong> Télécharger à la main les travaux sans PDF dans la bibliothèque, en commençant par ceux qui sont cités dans les textes. Utiliser d'abord les pages libres, puis IMIST avec votre propre compte.</p>
+<p>Trois travaux cités dans la section 2.4 de l'article 1 sont en accès ouvert et demandent seulement un téléchargement à la main : <a href="https://doi.org/10.1186/s12874-017-0459-5">10.1186/s12874-017-0459-5</a>, <a href="https://doi.org/10.1186/1471-2105-11-492">10.1186/1471-2105-11-492</a> et <a href="https://doi.org/10.1186/1471-2105-10-46">10.1186/1471-2105-10-46</a>.</p>
+<p><strong>Pourquoi.</strong> Certains sites bloquent les programmes, et les conditions d'IMIST interdisent le téléchargement automatisé. Sans le PDF, une citation ne peut pas être vérifiée dans le texte.</p>
+<p><strong>Où.</strong> <a href="../references/inventory.html">Inventaire</a>.</p>
+<p><strong>Terminé quand.</strong> Chaque travail cité a son PDF, ou une note indique qu'aucun accès n'a été trouvé.</p>
+<p><strong>Travaux cités sans PDF</strong></p>
+<ol><li><strong>Widlak et Peeters (2020)</strong> · Administrative errors and the burden of correction and consequence: how information technology exacerbates the consequences of bureaucratic mistakes for citizens<br><span class="mu"><a href="https://doi.org/10.1504/ijeg.2020.106998">DOI</a> · cité dans : État de l'art, Article 5, Thèse</span></li><li><strong>Barnes (2020)</strong> · “It Takes a While to Get Used to”: The Costs of Redeeming Public Benefits<br><span class="mu"><a href="https://doi.org/10.1093/jopart/muaa042">DOI</a> · cité dans : Article 5</span></li><li><strong>Peeters et Widlak (2023)</strong> · Administrative exclusion in the infrastructure‐level bureaucracy: The case of the Dutch daycare benefit scandal<br><span class="mu"><a href="https://doi.org/10.1111/puar.13615">DOI</a> · cité dans : État de l'art, Article 5</span></li><li><strong>Reagle (2022)</strong> · Disguising Reddit sources and the efficacy of ethical research<br><span class="mu"><a href="https://doi.org/10.1007/s10676-022-09663-w">DOI</a> · cité dans : Article 5</span></li><li><strong>Aamir et al. (2023)</strong> · Government Mobile Apps: Analysing Citizen Feedback via App Reviews<br><span class="mu"><a href="https://doi.org/10.1109/ASE56229.2023.00190">DOI</a> · cité dans : Débuter, Article 5</span></li><li><strong>Behn (2003)</strong> · Why Measure Performance? Different Purposes Require Different Measures<br><span class="mu"><a href="https://doi.org/10.1111/1540-6210.00322">DOI</a> · cité dans : Thèse</span></li><li><strong>Benstead (2013)</strong> · Effects of Interviewer–Respondent Gender Interaction on Attitudes toward Women and Politics: Findings from Morocco<br><span class="mu"><a href="https://doi.org/10.1093/ijpor/edt024">DOI</a> · cité dans : Article 4</span></li><li><strong>West et Blom (2016)</strong> · Explaining Interviewer Effects: A Research Synthesis<br><span class="mu"><a href="https://doi.org/10.1093/jssam/smw024">DOI</a> · cité dans : Débuter, État de l'art, Article 4, Thèse</span></li><li><strong>Li et al. (2017)</strong> · A scoping review of comparisons between abstracts and full reports in primary biomedical research<br><span class="mu"><a href="https://doi.org/10.1186/s12874-017-0459-5">DOI</a> · cité dans : Article 1</span></li><li><strong>Cohen et al. (2010)</strong> · The structural and content aspects of abstracts versus bodies of full text journal articles are different<br><span class="mu"><a href="https://doi.org/10.1186/1471-2105-11-492">DOI</a> · cité dans : Article 1</span></li><li><strong>Lin (2009)</strong> · Is searching full text more effective than searching abstracts?<br><span class="mu"><a href="https://doi.org/10.1186/1471-2105-10-46">DOI</a> · cité dans : Article 1</span></li><li><strong>DiMaggio et Powell (1983)</strong> · The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields<br><span class="mu"><a href="https://doi.org/10.2307/2095101">DOI</a> · cité dans : Article 3</span></li></ol>
+<p><strong>Liste de téléchargement avec liens</strong></p>
+<div class="todo"><p class="note">Il suffit de les enregistrer dans votre dossier Téléchargements : ils seront importés depuis cet emplacement. Dans chaque groupe, les articles cités dans vos textes viennent en premier.</p><h4>4. Sans accès trouvé (19)</h4><p class="mu">Demandez l'article à son auteur ou à votre bibliothèque universitaire.</p><ol><li><strong>West et Blom (2016)</strong> · Explaining Interviewer Effects: A Research Synthesis<br><span class="mu"><a href="https://doi.org/10.1093/jssam/smw024">DOI</a> · cité dans : Débuter, État de l'art, Article 4, Thèse</span></li><li><strong>Widlak et Peeters (2020)</strong> · Administrative errors and the burden of correction and consequence: how information technology exacerbates the consequences of bureaucratic mistakes for citizens<br><span class="mu"><a href="https://doi.org/10.1504/ijeg.2020.106998">DOI</a> · cité dans : État de l'art, Article 5, Thèse</span></li><li><strong>Peeters et Widlak (2023)</strong> · Administrative exclusion in the infrastructure‐level bureaucracy: The case of the Dutch daycare benefit scandal<br><span class="mu"><a href="https://doi.org/10.1111/puar.13615">DOI</a> · cité dans : État de l'art, Article 5</span></li><li><strong>Aamir et al. (2023)</strong> · Government Mobile Apps: Analysing Citizen Feedback via App Reviews<br><span class="mu"><a href="https://doi.org/10.1109/ASE56229.2023.00190">DOI</a> · cité dans : Débuter, Article 5</span></li><li><strong>DiMaggio et Powell (1983)</strong> · The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields<br><span class="mu"><a href="https://doi.org/10.2307/2095101">DOI</a> · cité dans : Article 3</span></li><li><strong>Behn (2003)</strong> · Why Measure Performance? Different Purposes Require Different Measures<br><span class="mu"><a href="https://doi.org/10.1111/1540-6210.00322">DOI</a> · cité dans : Thèse</span></li><li><strong>Barnes (2020)</strong> · “It Takes a While to Get Used to”: The Costs of Redeeming Public Benefits<br><span class="mu"><a href="https://doi.org/10.1093/jopart/muaa042">DOI</a> · cité dans : Article 5</span></li><li><strong>Cohen et al. (2010)</strong> · The structural and content aspects of abstracts versus bodies of full text journal articles are different<br><span class="mu"><a href="https://doi.org/10.1186/1471-2105-11-492">DOI</a> · cité dans : Article 1</span></li><li><strong>Li et al. (2017)</strong> · A scoping review of comparisons between abstracts and full reports in primary biomedical research<br><span class="mu"><a href="https://doi.org/10.1186/s12874-017-0459-5">DOI</a> · cité dans : Article 1</span></li><li><strong>Benstead (2013)</strong> · Effects of Interviewer–Respondent Gender Interaction on Attitudes toward Women and Politics: Findings from Morocco<br><span class="mu"><a href="https://doi.org/10.1093/ijpor/edt024">DOI</a> · cité dans : Article 4</span></li><li><strong>Reagle (2022)</strong> · Disguising Reddit sources and the efficacy of ethical research<br><span class="mu"><a href="https://doi.org/10.1007/s10676-022-09663-w">DOI</a> · cité dans : Article 5</span></li><li><strong>Lin (2009)</strong> · Is searching full text more effective than searching abstracts?<br><span class="mu"><a href="https://doi.org/10.1186/1471-2105-10-46">DOI</a> · cité dans : Article 1</span></li><li><strong>Janssen et Kuk (2016)</strong> · The challenges and limits of big data algorithms in technocratic governance<br><span class="mu"><a href="https://doi.org/10.1016/j.giq.2016.08.011">DOI</a></span></li><li><strong>Aoki (2020)</strong> · An experimental study of public trust in AI chatbots in the public sector<br><span class="mu"><a href="https://doi.org/10.1016/j.giq.2020.101490">DOI</a></span></li><li><strong>Gong et al. (2020)</strong> · Towards a comprehensive understanding of digital transformation in government: Analysis of flexibility and enterprise architecture<br><span class="mu"><a href="https://doi.org/10.1016/j.giq.2020.101487">DOI</a></span></li><li><strong>Wirtz et al. (2022)</strong> · Governance of artificial intelligence: A risk and guideline-based integrative framework<br><span class="mu"><a href="https://doi.org/10.1016/j.giq.2022.101685">DOI</a></span></li><li><strong>Oubibi et al. (2022)</strong> · The Challenges and Opportunities for Developing the Use of Data and Artificial Intelligence (AI) in North Africa: Case of Morocco<br><span class="mu"><a href="https://doi.org/10.1007/978-3-031-02447-4_9">DOI</a></span></li><li><strong>Glassey (2005)</strong> · A Proximity Indicator for e-Government<br><span class="mu"><a href="https://doi.org/10.1300/j399v01n04_02">DOI</a></span></li><li><strong>Barodi et Lalaoui (2023)</strong> · Moroccan Public Administration in the Era of Artificial Intelligence: What Challenges to Overcome?<br><span class="mu"><a href="https://doi.org/10.1109/icoa58279.2023.10308838">DOI</a></span></li></ol></div>
+<h3 id="T3-fr">T3. Obtenir les textes encore manquants</h3>
+<p><strong>Déjà détenus et lus par un modèle d'IA.</strong> Les lois et décrets sur le score des ménages, la loi 09-08 et son décret d'application, le texte officiel de la loi 31-13, la loi 03-01 sur la motivation, la loi 41-90 sur les tribunaux administratifs, la loi 01-22 sur les bureaux d'information sur le crédit, la loi 41-26 modifiant la loi 58-23, les lois 59-23 et 60-22, la Constitution, et les délibérations D-120, D-126, D-188 et D-195 de 2020 et 480-AU-2013 de la CNDP. Le <a href="../papers/supplement-2.html">supplément</a> de l'article 2 donne la liste des 46 textes fouillés.</p>
+<p><strong>Quoi faire.</strong> Trouver ou demander, pour l'article 2 :</p>
+<ul>
+<li>le manuel de procédures du registre social, prévu par la loi 72-18, et toute note technique sur la façon dont les poids ont été estimés ;</li>
+<li>toute étude d'impact faite pour le score des ménages ;</li>
+<li>le texte de la Convention 108 du Conseil de l'Europe ;</li>
+<li>des décisions de justice. Notre recherche du 26 décembre 2026 n'a trouvé aucun jugement sur le score, mais c'est une preuve faible : des sites ont refusé l'accès ou demandaient un compte. Une personne ayant accès aux bases des tribunaux doit la refaire. Les termes utilisés sont dans le supplément.</li>
+</ul>
+<p>Pour la thèse et le contexte général :</p>
+<ul>
+<li>le rapport de l'UNESCO sur l'état de préparation du Maroc ;</li>
+<li>le texte officiel de Digital Morocco 2030 ;</li>
+<li>l'enquête 2026 des Nations unies sur l'e-gouvernement, pour vérifier la 89e place annoncée par la presse.</li>
+</ul>
+<p><strong>Pourquoi.</strong> L'article 2 dit qu'aucun texte <em>détenu</em> n'exige qu'un compte rendu accompagne le score. Une seule loi, un seul manuel ou un seul jugement parmi les textes manquants pourrait changer ce résultat. Pour les autres documents, nos textes s'appuient sur des sources secondaires.</p>
+<p><strong>Où.</strong> <a href="../papers/paper-2-policy.html">Article 2</a>, sections 3.4, 6.4 et 9, <a href="../thesis/thesis.html">thèse</a>, introduction générale, section 3.2 et limites, et <a href="research-plan.html">plan de recherche</a>, section 4.</p>
+<p><strong>Terminé quand.</strong> Chaque document a été lu, le script de recherche (<code>scripts/p2_crossref.py</code>) a été relancé sur les nouveaux textes, et les passages qui en dépendent sont à jour, ou leur absence reste signalée.</p>
+<h2 id="fr-6">B. Codage et vérifications par des personnes</h2>
+<h3 id="T4-fr">T4. Vérification humaine des 89 poids et des citations juridiques</h3>
+<p><strong>Quoi faire.</strong> La liste de contrôle et les feuilles sont prêtes dans le dossier <code>review/human_coding/paper2</code>.</p>
+<ol>
+<li><strong>Les poids.</strong> Une personne qui lit le français ouvre les annexes du décret 2-21-582, qui sont des images, et écrit les 89 valeurs sans regarder la colonne de l'IA. Elle compare ensuite. Si une valeur diffère, la corriger, relancer <code>scripts/p2_score.py</code> et mettre à jour les tableaux, l'encadré et le graphique.</li>
+<li><strong>Les conventions.</strong> Demander à l'agence des registres ou à un statisticien de les confirmer : des dépenses en dirhams par an, oui compté 1 et non 0, un tiret lu comme zéro, la ligne sur la couverture maladie, les deux lignes sur les pièces en milieu rural, et un score égal au seuil.</li>
+<li><strong>Les citations et lectures juridiques.</strong> Une personne formée au droit marocain qui lit l'arabe vérifie les 43 lignes de la feuille juridique : d'abord la citation, lettre par lettre, puis la lecture. Les questions qui demandent un avis sont dans <a class="td" href="../plan/to-do.html#T9-fr">À faire T9</a>.</li>
+</ol>
+<p>L'ancienne tâche, le double codage de dix textes selon neuf principes, ne soutient plus l'article. Sa grille est conservée dans le <a href="../papers/supplement-2.html">supplément</a>. Deux personnes ne devraient la recoder que si la thèse utilise ses scores. Dans ce cas, la loi 31-13 doit être codée d'après son texte officiel et non d'après le guide.</p>
+<p><strong>Pourquoi.</strong> Deux modèles d'IA ont transcrit les annexes séparément et s'accordent sur les 89 valeurs, mais ils peuvent partager une erreur. Tous les scores de l'article 2 dépendent de ces valeurs. Les citations, les traductions de l'arabe et du français et les lectures n'ont pas non plus été vérifiées par une personne.</p>
+<p><strong>Où.</strong> <a href="../papers/paper-2-policy.html">Article 2</a>, sections 3.3, 4 et 5, <a href="../papers/supplement-2.html">supplément</a>, et <a href="../thesis/thesis.html">thèse</a>, sections 2.4, 3.2 et 3.6.</p>
+<p><strong>Terminé quand.</strong> Les deux feuilles sont complètes, chaque différence est tranchée dans la source, et les calculs et le texte s'accordent avec les valeurs corrigées.</p>
+<h3 id="T5-fr">T5. Codage humain des avis d'applications</h3>
+<p><strong>Quoi faire.</strong> Obtenir d'abord l'avis éthique (<a class="td" href="../plan/to-do.html#T8-fr">À faire T8</a>). Les feuilles ne doivent pas être envoyées avant.</p>
+<p>Le dossier est prêt : <code>review/human_coding/paper5</code>. Il contient les mots de personnes privées et ne doit jamais être publié ni placé sur un espace partagé ouvert à d'autres. Sa grille de codage a deux couches :</p>
+<ol>
+<li><strong>Source :</strong> qu'est-ce qui rend la chose difficile ? Exigence, complexité ou défaillance. Pour une défaillance, le codeur dit aussi si elle concerne l'<em>entrée</em>.</li>
+<li><strong>Coût :</strong> que dit supporter la personne ? Apprentissage, conformité, coût psychologique ou exclusion.</li>
+</ol>
+<p>Deux personnes codent séparément les 337 avis négatifs : 120 de l'application de sécurité sociale et les 157 de l'application d'identité, de juillet 2025, et 60 des mois suivants. N'envoyer à chacune que sa propre feuille et une grille de codage. Quand les deux ont fini, et avant qu'elles en discutent, lancer <code>scripts/p5_human_agreement.py</code>. Il compare les deux personnes, puis l'IA à chacune d'elles. Certains codes ne correspondront plus à ceux qui sont publiés : les tableaux de l'article 5 seront à refaire.</p>
+<p>Une personne devrait aussi lire les 530 avis de l'application d'identité où l'on a cherché des signes de dépendance à un autre service, et vérifier le dictionnaire des thèmes.</p>
+<p><strong>Pourquoi.</strong> Tous les codeurs étaient des machines, et la plupart des ensembles n'ont été lus qu'en un passage d'IA. Les codes actuels mêlent sources et coûts. La lecture élargie des 530 donne un signal faible, qui demande un jugement humain. Les codeurs humains ne seront qu'en partie à l'aveugle, car beaucoup d'avis nomment l'application. Les pourcentages restent provisoires d'ici là.</p>
+<p><strong>Où.</strong> <a href="../papers/paper-5-citizen-voice.html">Article 5</a>, sections 4.3, 5.2, 5.4 et 7, et <a href="../thesis/thesis.html">thèse</a>, sections 2.4 et 3.5.</p>
+<p><strong>Terminé quand.</strong> L'accord humain est publié pour chaque code dans les deux applications, et les pourcentages sont confirmés ou corrigés.</p>
+<h3 id="T6-fr">T6. Codage humain des portails et visite de ceux qui n'ont pas été lus</h3>
+<p><strong>Quoi faire.</strong></p>
+<ol>
+<li><strong>Coder les portails.</strong> Deux personnes codent séparément les 69 portails de l'article 3, sans voir les codes de l'IA. Pour chaque portail et chacun des trois droits, elles répondent par oui ou non à cinq questions : quoi, où, comment, quand, et ensuite. Chaque oui s'appuie sur un passage copié de la page. Un nouveau dossier pour ces cinq étapes est prêt. Il contient les règles, fondées sur la grille de <code>data/processed/p3_codebook5.txt</code>, deux feuilles vides et les pages enregistrées entières, que les modèles d'IA n'ont lues qu'en partie quand elles étaient longues. Il ne doit pas être publié. L'ancien dossier, sur la distance et sur le contenu des textes sur les données, n'est plus utilisé. Les deux personnes doivent lire le français et l'arabe. Quand elles ont fini, lancer <code>scripts/p3_human_agreement5.py</code>. Si le temps manque, elles codent les 35 premiers portails, dont l'ordre est aléatoire, et l'article le dit.</li>
+<li><strong>Visiter les portails non lus.</strong> Sur les 99 institutions du registre, 25 ont un site qui n'est toujours pas lu. Dix des 23 du groupe du gouvernement en font partie. Ouvrir chacun dans un navigateur ordinaire, le coder avec les mêmes règles et noter la date. La liste est dans <code>data/processed/p3_frame5_status.csv</code>. Ne pas chercher à contourner un refus.</li>
+<li><strong>Compléter le registre.</strong> Chercher un site pour les cinq organes constitutionnels où nous n'en avons trouvé aucun, et comparer les régulateurs et les portails de services à une liste officielle s'il en existe une.</li>
+</ol>
+<p>Un point pour information. La page d'accueil enregistrée du portail des archives nationales (archivesdumaroc.ma), capturée le 26 décembre 2026, contient des liens cachés vers des sites de jeux d'argent. Ils semblent avoir été ajoutés par un tiers. L'auteur ou l'autrice peut souhaiter en informer l'institution. Nous n'avons pas suivi ces liens.</p>
+<p><strong>Pourquoi.</strong> Des modèles d'IA d'une même famille ont donné tous les codes. Deux d'entre eux s'accordent sur 1 016 jugements sur 1 035 (98 %), mais le kappa descend à 0,65 et 0,55 pour le « quand » et le « et ensuite » des textes sur la réclamation, et des modèles d'une même famille peuvent partager des erreurs. Les portails non lus pourraient aussi déplacer les résultats. La part du registre dotée d'un texte actionnable se situe entre 4 % et 29 % pour les données personnelles, 11 % et 36 % pour la réclamation, et 12 % et 37 % pour l'accès à l'information.</p>
+<p><strong>Où.</strong> <a href="../papers/paper-3-portals.html">Article 3</a>, sections 4.1, 4.3, 5 et 7, son <a href="../papers/supplement-3.html">supplément</a>, et <a href="../thesis/thesis.html">thèse</a>, sections 3.3 et 5.1.</p>
+<p><strong>Terminé quand.</strong> L'accord humain est publié, chaque code est confirmé ou corrigé, les portails non lus sont codés ou leur refus est noté, et les tableaux sont à jour.</p>
+<h3 id="T7-fr">T7. Codage humain de 200 résumés et de 20 articles complets</h3>
+<p><strong>Quoi faire.</strong> Le dossier est prêt : <code>review/human_coding/paper1</code>, avec une grille de codage en anglais et en français. Il ne doit pas être publié. Deux personnes codent les mêmes textes, seules et sans voir aucun code de l'IA :</p>
+<ol>
+<li><strong>200 résumés</strong> qui réunissent des mots d'éthique et de performance.</li>
+<li><strong>20 articles complets</strong>, tirés au hasard parmi les 80 lus par l'IA. La feuille donne le DOI et une adresse, non le texte.</li>
+</ol>
+<p>Pour chaque texte, elles donnent la marche la plus haute de l'échelle qu'il atteint : risque nommé, arbitrage nommé, appel à l'équilibre, ou buts pesés. Pour les articles, elles disent aussi si les auteurs parlent en leur nom, et si le passage est un point principal ou une remarque en passant.</p>
+<p>Le dossier estime le temps à 7 à 14 heures par personne pour les résumés, et à environ 20 heures pour les articles. Si le temps manque, coder d'abord les articles, puis la moitié des résumés. Une étape suivante, si possible, est d'ajouter les autres articles qui pèsent, et 30 à 40 articles de revues de niveau supérieur obtenus par une bibliothèque.</p>
+<p>Une personne devrait aussi vérifier un échantillon des travaux conservés et exclus par le filtre.</p>
+<p><strong>Pourquoi.</strong> Des modèles d'IA d'un seul fournisseur ont fait toute la lecture. Sur les résumés, les deux lecteurs en aveugle s'accordent assez bien (kappa 0,75). Sur les articles qui pèsent les buts, non : parmi 40 articles lus deux fois, le premier en a trouvé 7 et le second 3. La part centrale, entre 5 et 20 % environ, est donc incertaine. Les articles ont aussi été lus à travers des passages choisis, non en entier.</p>
+<p><strong>Où.</strong> <a href="../papers/paper-1-literature.html">Article 1</a>, sections 3.3 à 3.6, 4.2, 4.3 et 6, son <a href="../papers/supplement-1.html">supplément</a>, et <a href="../thesis/thesis.html">thèse</a>, sections 2.4 et 3.1.</p>
+<p><strong>Terminé quand.</strong> L'accord entre les deux personnes est publié pour chaque niveau, les parts sont à jour avec leurs intervalles, et le titre convient toujours au résultat.</p>
+<h2 id="fr-11">C. Avis et règles</h2>
+<h3 id="T8-fr">T8. Avis éthique sur les avis d'applications</h3>
+<p><strong>Quoi faire.</strong> Demander à l'UM5 un avis sur l'usage d'avis publics d'applications. Décrire les garanties déjà en place : noms d'auteurs supprimés à la collecte, avis paraphrasés, aucun cité dans l'article 5, noms de comptes et liens masqués dans les feuilles de codage. Demander aussi si deux personnes peuvent lire les textes pour les coder, et si les textes enregistrés peuvent être conservés ou partagés.</p>
+<p><strong>Pourquoi.</strong> Les avis sont publics, mais leurs auteurs n'ont pas accepté d'être étudiés, et un texte cité peut parfois être retrouvé. Le codage humain de <a class="td" href="../plan/to-do.html#T5-fr">À faire T5</a> ne peut pas commencer avant cet avis, car les feuilles contiennent les textes.</p>
+<p><strong>Où.</strong> <a href="../papers/paper-5-citizen-voice.html">Article 5</a>, section 4.5, et <a href="../thesis/thesis.html">thèse</a>, section 2.4.</p>
+<p><strong>Terminé quand.</strong> L'avis a été reçu et il est mentionné dans l'article 5 et dans la thèse.</p>
+<h3 id="T9-fr">T9. Avis juridique sur notre lecture des lois</h3>
+<p><strong>Quoi faire.</strong> Poser ces questions à un juriste :</p>
+<ol>
+<li><strong>Champ.</strong> La loi 09-08 exclut les données recueillies en application d'une législation particulière (article 2(4)). Cette exclusion couvre-t-elle les registres sociaux ? Sinon, les articles 7(b), 7(c) et 8 s'appliquent-ils pleinement, et atteignent-ils la contribution de chaque valeur au score ?</li>
+<li><strong>Renvoi.</strong> La loi 72-18 renvoie à la protection des données personnelles (articles 3, 20 et 43). Ce renvoi inclut-il aussi l'article 11 de la loi 09-08 ? Les droits suivent-ils le score quand un autre organisme l'utilise ?</li>
+<li><strong>Article 11.</strong> Atteint-il un refus fondé sur le score des ménages ? Le score est-il une simple étape préparatoire, ou le seul fondement ? Définit-il un profil ou un aspect de la personnalité ?</li>
+<li><strong>Autorisation préalable.</strong> Une autorisation de la CNDP était-elle nécessaire pour les registres (article 12) ?</li>
+<li><strong>Motifs.</strong> Selon les lois 03-01 et 55-19, « score supérieur au seuil » est-il un motif suffisant, ou faut-il donner les valeurs qui fondent le score ? La fin de l'aide est-elle le retrait d'un droit au sens de la loi 03-01, article 2(d) ?</li>
+<li><strong>Demande bloquée.</strong> Quand la plateforme empêche une personne de terminer, est-ce un refus, un refus implicite ou rien en droit ? Quel recours existe ?</li>
+<li><strong>La formule.</strong> Un ménage peut-il mettre en cause la formule, des années après sa publication, quand il conteste un refus individuel ?</li>
+<li><strong>Autres membres.</strong> La personne qui déclare le ménage peut-elle obtenir les données des autres adultes sans mandat de chacun d'eux ?</li>
+<li><strong>Ce qui nous a échappé.</strong> Existe-t-il un jugement, une circulaire ou un texte ultérieur sur ces points ? Les textes d'application de la loi 01-22 sur les bureaux d'information sur le crédit ont-ils été publiés ?</li>
+</ol>
+<p><strong>Pourquoi.</strong> Ces lectures sont notre interprétation, faite avec un modèle d'IA. L'affirmation centrale de l'article 2, l'argument sur les demandes bloquées et plusieurs recommandations reposent sur elles. Si la loi générale donne déjà un compte rendu complet, l'affirmation devient plus étroite. La feuille des 43 citations et lectures (<a class="td" href="../plan/to-do.html#T4-fr">À faire T4</a>) peut être confiée à la même personne.</p>
+<p><strong>Où.</strong> <a href="../papers/paper-2-policy.html">Article 2</a>, sections 5.2, 5.3, 6, 8.4 et 9, et <a href="../thesis/thesis.html">thèse</a>, sections 3.2, 3.6 et 4.2 et chapitre 6.</p>
+<p><strong>Terminé quand.</strong> L'avis a été reçu et la formulation des deux textes s'y accorde.</p>
+<h3 id="T10-fr">T10. Relecture par la direction de thèse et décision de fusion</h3>
+<p><strong>Quoi faire.</strong> Faire relire les cinq articles et la thèse par la direction de thèse. Décider ensemble si une fusion des articles 2 et 3 a encore un sens.</p>
+<p><strong>Pourquoi.</strong> Jusqu'ici, seuls des agents IA ont joué les relecteurs. Ils ne remplacent pas des personnes. L'un d'eux a recommandé la fusion quand les articles étaient courts et proches l'un de l'autre. L'article 2 porte maintenant sur le score des ménages et l'article 3 sur ce que les portails disent aux citoyens qui veulent user de leurs droits : ils ont beaucoup moins en commun. La décision vous revient, avec votre directeur ou directrice de thèse.</p>
+<p><strong>Où.</strong> Les cinq articles, la <a href="../thesis/thesis.html">thèse</a>, et le <a href="submission-plan.html">plan de soumission</a>, section 2.</p>
+<p><strong>Terminé quand.</strong> Chaque texte est revenu avec des commentaires et la fusion est tranchée.</p>
+<h3 id="T11-fr">T11. Règles de l'école doctorale</h3>
+<p><strong>Quoi faire.</strong> Demander à l'école doctorale si Scopus, un quartile ou un rang FNEGE est exigé, et combien d'articles doivent être acceptés.</p>
+<p><strong>Pourquoi.</strong> La réponse peut changer le choix des revues et l'ordre de soumission.</p>
+<p><strong>Où.</strong> <a href="submission-plan.html">Plan de soumission</a>, sections 2 à 4.</p>
+<p><strong>Terminé quand.</strong> Les règles ont été obtenues auprès de l'école et le plan de soumission a été vérifié à leur lumière.</p>
+<h2 id="fr-16">D. Rédaction et soumission</h2>
+<h3 id="T12-fr">T12. Réécrire avec vos mots et déclarer l'usage de l'IA</h3>
+<p><strong>Quoi faire.</strong> Réécrire vous-même chaque texte. Déclarer ensuite l'usage de l'IA selon les règles de l'UM5 et de la revue choisie.</p>
+<p><strong>Pourquoi.</strong> Un modèle d'IA a rédigé ces textes, codé des données et joué les relecteurs. Aucun éditeur consulté n'accepte l'IA comme auteur, et la plupart demandent une déclaration. Emerald interdit le texte rédigé par IA, selon un extrait de recherche de ses règles. Vous devez pouvoir défendre chaque phrase et chaque code.</p>
+<p><strong>Où.</strong> Les cinq articles, la <a href="../thesis/thesis.html">thèse</a>, et le <a href="submission-plan.html">plan de soumission</a>, section 1.</p>
+<p><strong>Terminé quand.</strong> Le texte est le vôtre et la déclaration figure dans chaque soumission et dans la thèse.</p>
+<h3 id="T13-fr">T13. Mettre chaque article au format de sa revue</h3>
+<p><strong>Quoi faire.</strong> Réécrire chaque article avec vos mots (<a class="td" href="../plan/to-do.html#T12-fr">À faire T12</a>) et, ce faisant, l'adapter aux règles de la revue choisie : limite de mots, résumé, titres, style des références, nombre de tableaux, version anonyme. Déplacer des détails en annexe ou dans un supplément si besoin. Vérifier si les tableaux et les références comptent dans la limite. Pour l'article 3, les codes et les scripts pourraient être déposés dans une archive ouverte avant la soumission. Les pages enregistrées doivent en rester exclues, car elles peuvent contenir des noms.</p>
+<p><strong>Pourquoi.</strong> La longueur est atteinte : les articles comptent environ 6 700 à 8 400 mots en anglais, tableaux compris, sans les références. Chacun a aussi un supplément. Les limites trouvées sont de 10 000 mots pour <em>AI &amp; Society</em>, 9 000 pour la <em>Revue internationale des sciences administratives</em> (IRAS) et 7 500 à 12 000 pour <em>JeDEM</em>. Nous n'en avons trouvé aucune pour les autres revues. <em>Data &amp; Policy</em> demande environ 8 000 mots, hors références. <em>JeDEM</em> compte les références dans sa limite : les articles 1, 3 et 5 devraient donc atteindre son minimum avec leur bibliographie, à vérifier dans son modèle.</p>
+<p><strong>Où.</strong> Les cinq articles. Les longueurs trouvées figurent dans le <a href="submission-plan.html">plan de soumission</a>, section 3.</p>
+<p><strong>Terminé quand.</strong> Chaque article respecte toutes les règles de forme de sa revue de premier choix et il est écrit avec vos mots. Cela dépend de <a class="td" href="../plan/to-do.html#T1-fr">À faire T1</a> et de <a class="td" href="../plan/to-do.html#T14-fr">À faire T14</a>.</p>
+<h3 id="T14-fr">T14. Confirmer les chiffres des revues</h3>
+<p><strong>Quoi faire.</strong> Ouvrir la page de chaque revue et confirmer les chiffres marqués †, la longueur et la voie gratuite sur abonnement. Vérifier le titre dans Scopus Sources le jour de la soumission.</p>
+<p><strong>Pourquoi.</strong> Plusieurs sites d'éditeurs bloquent la lecture automatique. Les chiffres marqués † n'ont été vus que dans des extraits de recherche, et les listes de revues changent.</p>
+<p><strong>Où.</strong> <a href="submission-plan.html">Plan de soumission</a>, sections 1 et 3.</p>
+<p><strong>Terminé quand.</strong> Aucun chiffre utilisé pour la revue choisie ne porte encore la marque †, et l'absence de frais est confirmée.</p>
+<h2 id="fr-20">E. Compléter la thèse</h2>
+<h3 id="T15-fr">T15. Écrire la partie épistémologique</h3>
+<p><strong>Quoi faire.</strong> Développer entièrement la posture de recherche : ce que le pragmatisme signifie ici, pourquoi le raisonnement est abductif, et comment le modèle PACTE se construit à partir des résultats. L'appuyer sur des auteurs que vous avez lus.</p>
+<p><strong>Pourquoi.</strong> La thèse énonce sa posture en quelques paragraphes et ne cite aucun auteur à ce sujet.</p>
+<p><strong>Où.</strong> <a href="../thesis/thesis.html">Thèse</a>, section 2.1.</p>
+<p><strong>Terminé quand.</strong> La partie se suffit à elle-même, avec ses sources, et explique aussi dans quelle mesure les cinq études peuvent s'appuyer l'une sur l'autre, puisque des modèles d'IA en ont codé plusieurs.</p>
+<h3 id="T16-fr">T16. Comparer PACTE aux grands cadres sur l'IA</h3>
+<p><strong>Quoi faire.</strong> Comparer les cinq dimensions de PACTE à la recommandation de l'UNESCO, au règlement européen sur l'IA et aux études d'impact algorithmique.</p>
+<p><strong>Pourquoi.</strong> PACTE n'a été comparé qu'à deux cadres. La contestation et la vie privée sont déjà des principes courants en éthique de l'IA : la comparaison doit montrer ce que PACTE apporte vraiment.</p>
+<p><strong>Où.</strong> <a href="../thesis/thesis.html">Thèse</a>, chapitre 5, tableau sur l'apport de PACTE aux modèles existants.</p>
+<p><strong>Terminé quand.</strong> Le tableau de comparaison couvre ces cadres et l'originalité revendiquée est ajustée au résultat.</p>
+<h3 id="T17-fr">T17. Ajouter les pages institutionnelles</h3>
+<p><strong>Quoi faire.</strong> Ajouter à la thèse les pages d'auteur, de direction et d'établissement, dans la forme demandée par l'école doctorale.</p>
+<p><strong>Pourquoi.</strong> La version de travail ne les contient pas.</p>
+<p><strong>Où.</strong> <a href="../thesis/thesis.html">Thèse</a>, pages d'ouverture.</p>
+<p><strong>Terminé quand.</strong> Les pages sont complètes et suivent les règles obtenues dans <a class="td" href="../plan/to-do.html#T11-fr">À faire T11</a>.</p>
+<h2 id="fr-24">F. Preuves plus solides et études suivantes</h2>
+<h3 id="T18-fr">T18. Ajouter les données d'Arab Barometer et de l'ANRT</h3>
+<p><strong>Quoi faire.</strong> S'inscrire auprès d'Arab Barometer et ajouter ses vagues marocaines à l'article 4 comme test de robustesse. Vérifier d'abord si ses fichiers identifient l'enquêteur : sans cela, le test principal de l'article 4 ne peut pas être refait. Obtenir les tableaux publiés de l'enquête TIC des ménages de l'ANRT pour les articles 4 et 5.</p>
+<p><strong>Pourquoi.</strong> Le formulaire d'Arab Barometer demande des données personnelles : personne ne peut le remplir à votre place. Le site de l'ANRT n'a pas répondu.</p>
+<p><strong>Où.</strong> <a href="../papers/paper-4-trust.html">Article 4</a>, <a href="../papers/paper-5-citizen-voice.html">article 5</a>, et <a href="research-plan.html">plan de recherche</a>, section 4.</p>
+<p><strong>Terminé quand.</strong> Les résultats ajoutés sont publiés, y compris ceux qui contredisent les résultats actuels.</p>
+<h3 id="T19-fr">T19. Lire le portail de la sécurité sociale et interroger la CNSS sur sa connexion</h3>
+<p><strong>Quoi faire.</strong></p>
+<ol>
+<li><strong>Le portail.</strong> Visiter le portail de la caisse de sécurité sociale (CNSS) quand il sera de nouveau en service, et le coder jusqu'à deux clics avec la grille des cinq étapes de l'article 3.</li>
+<li><strong>La connexion.</strong> Écrire à la CNSS et demander des dates et des communiqués officiels. Quand le code à usage unique est-il entré dans l'application <em>Ma CNSS</em> ? Quand la connexion par identité est-elle devenue obligatoire dans l'application et sur Damancom, le portail des employeurs ? Combien de temps chaque code a-t-il duré ? Le portail web des assurés est-il resté ouvert en juillet 2025 ?</li>
+</ol>
+<p><strong>Pourquoi.</strong> Le portail était en maintenance quand nous avons collecté les pages, et il n'appartient à aucun des groupes du registre. Le cas principal de l'article 5 n'a donc pas de données de portail. L'article 5 date aussi le code dans l'application d'après le premier avis qui le mentionne, le 21 juillet 2025. La vraie date peut être plus précoce. Nous ne détenons aucun communiqué officiel, et la presse ne s'accorde pas sur la durée prévue du code.</p>
+<p><strong>Où.</strong> <a href="../thesis/thesis.html">Thèse</a>, section 5.2, <a href="../papers/paper-3-portals.html">article 3</a>, section 7, et <a href="../papers/paper-5-citizen-voice.html">article 5</a>, sections 3, 5.1 et 7.</p>
+<p><strong>Terminé quand.</strong> Les droits affichés sur le portail sont relevés avec la date de la visite, et la chronologie de l'article 5 utilise les dates données par la CNSS, ou dit qu'aucune réponse n'est venue.</p>
+<h3 id="T20-fr">T20. Valider les planchers de PACTE</h3>
+<p><strong>Quoi faire.</strong> Appliquer PACTE à un service, avec ses gestionnaires et ses usagers, et tester si les planchers ont un sens pour eux. Compléter la base juridique du plancher d'équité. Le score des ménages est un bon candidat, car sa règle est publique.</p>
+<p><strong>Pourquoi.</strong> PACTE a été illustré de l'extérieur, jamais testé dans une administration. Tant que ses planchers ne sont pas validés, il donne un profil et non un verdict.</p>
+<p><strong>Où.</strong> <a href="../thesis/thesis.html">Thèse</a>, sections 5.1 et 5.4.</p>
+<p><strong>Terminé quand.</strong> Les planchers sont confirmés ou révisés après une application réelle.</p>
+<h3 id="T21-fr">T21. Études complémentaires</h3>
+<p><strong>Quoi faire.</strong> Choisir parmi les études que proposent la thèse et les articles :</p>
+<ul>
+<li>la façon dont les ménages vivent le score et sa révision, et ce que deviennent les demandeurs bloqués ;</li>
+<li>l'usage du droit d'accès aux données, et ce que change un compte rendu joint au score (article 2) ;</li>
+<li>si quatre phrases sur le comment, le quand et la suite aident à écrire une demande complète, et d'où les équipes web tirent le texte de leurs pages (article 3) ;</li>
+<li>les plaintes sur d'autres services ayant adopté l'application d'identité, de façon facultative ou obligatoire (article 5) ;</li>
+<li>des entretiens avec des agents et des usagers ;</li>
+<li>un audit des portails refait chaque année.</li>
+</ul>
+<p><strong>Pourquoi.</strong> Les études actuelles voient des textes, des affichages et des perceptions, pas l'intérieur d'un système ni la conduite des citoyens. Le score des ménages n'est plus seulement le sujet d'un sixième article : l'article 2 traite maintenant ses textes et sa formule. Il reste à étudier sa pratique.</p>
+<p><strong>Où.</strong> <a href="../thesis/thesis.html">Thèse</a>, section 3.6 et perspectives, <a href="../papers/paper-2-policy.html">article 2</a>, section 9, <a href="../papers/paper-3-portals.html">article 3</a>, section 7, et <a href="../papers/paper-5-citizen-voice.html">article 5</a>, section 7.</p>
+<p><strong>Terminé quand.</strong> Une étude a été choisie avec la direction de thèse et possède son propre plan.</p>
+<h3 id="T22-fr">T22. Interroger Afrobarometer sur les numéros d'enquêteur, les codes de zone et le terrain</h3>
+<p><strong>Quoi faire.</strong> Écrire à Afrobarometer et à son partenaire marocain au sujet des six vagues utilisées : 2013, 2015, 2018, 2021, 2022 et 2024. Demander d'abord :</p>
+<ul>
+<li><strong>si chaque numéro d'enquêteur de la vague 2015 désigne une seule personne.</strong> Dans cette vague, les notes que l'enquêteur donne seul à la fin de l'entretien se ressemblent à peine sous un même numéro, à la différence des autres vagues.</li>
+</ul>
+<p>Demander aussi :</p>
+<ul>
+<li>le code de la zone de sondage de chaque entretien ;</li>
+<li>les règles d'affectation des enquêteurs aux zones et aux ménages ;</li>
+<li>la façon dont les ménages et les répondants ont été choisis ;</li>
+<li>la composition des équipes, et si les collègues travaillaient toujours dans les mêmes lieux ;</li>
+<li>la façon dont les réponses ont été notées et contrôlées, et ce qui a changé sur le terrain d'une vague à l'autre ;</li>
+<li>les questionnaires dans les langues utilisées, surtout celui de 2013, où la question sur la difficulté était posée autrement.</li>
+</ul>
+<p><strong>Pourquoi.</strong> La réponse sur 2015 décide de la lecture du résultat principal de l'article 4. Pour les documents et le conseil local, l'association baisse de 4,6 points avec les six vagues et de 7,1 sans 2015. Si le numéro ne désigne pas une seule personne, cette vague ne peut pas montrer d'effet d'enquêteur. Les fichiers publics ne donnent pas non plus le code de zone : il a fallu reconstituer les zones à partir de la région, du milieu, de la date de l'entretien et des caractéristiques locales relevées. Les règles aideraient à savoir si les enquêteurs ont interrogé différemment ou atteint des ménages différents. C'est une question de méthode, non un soupçon.</p>
+<p><strong>Où.</strong> <a href="../papers/paper-4-trust.html">Article 4</a>, sections 3.1, 3.3, 4.1, 4.3, 5 et 6, et <a href="../thesis/thesis.html">thèse</a>, section 3.4.</p>
+<p><strong>Terminé quand.</strong> L'analyse a été refaite avec les vrais codes et la réponse sur 2015, ou le refus est signalé dans l'article.</p><div class="pn"><a href="../plan/submission-plan.html">← Soumission</a><a href="../plan/model-papers.html">Modèles →</a></div></article><article data-lang="en" lang="en"><h1>Work still to be done</h1><p class="tm">Reading time: about 25 min</p><details class="toc"><summary>Contents</summary><ol><li class="l2"><a href="#en-1">Summary</a></li><li class="l2"><a href="#en-2">A. Reading and documents</a></li><li class="l3"><a href="#T1-en">T1. Read the cited works in full</a></li><li class="l3"><a href="#T2-en">T2. Download the missing PDFs</a></li><li class="l3"><a href="#T3-en">T3. Obtain the texts still missing</a></li><li class="l2"><a href="#en-6">B. Human coding and checks</a></li><li class="l3"><a href="#T4-en">T4. Human check of the 89 weights and the legal quotations</a></li><li class="l3"><a href="#T5-en">T5. Human coding of the app reviews</a></li><li class="l3"><a href="#T6-en">T6. Human coding of the portals and visit of the unread ones</a></li><li class="l3"><a href="#T7-en">T7. Human coding of 200 abstracts and 20 whole articles</a></li><li class="l2"><a href="#en-11">C. Opinions and rules</a></li><li class="l3"><a href="#T8-en">T8. Ethics opinion on app reviews</a></li><li class="l3"><a href="#T9-en">T9. Legal opinion on the reading of the laws</a></li><li class="l3"><a href="#T10-en">T10. Supervisor review and the merger decision</a></li><li class="l3"><a href="#T11-en">T11. Doctoral school rules</a></li><li class="l2"><a href="#en-16">D. Writing and submission</a></li><li class="l3"><a href="#T12-en">T12. Rewrite in your own words and declare the use of AI</a></li><li class="l3"><a href="#T13-en">T13. Fit each paper to its journal</a></li><li class="l3"><a href="#T14-en">T14. Confirm the journal figures</a></li><li class="l2"><a href="#en-20">E. Completing the thesis</a></li><li class="l3"><a href="#T15-en">T15. Write the epistemology section</a></li><li class="l3"><a href="#T16-en">T16. Compare PACTE with the main AI frameworks</a></li><li class="l3"><a href="#T17-en">T17. Add the institutional pages</a></li><li class="l2"><a href="#en-24">F. Stronger evidence and next studies</a></li><li class="l3"><a href="#T18-en">T18. Add Arab Barometer and ANRT data</a></li><li class="l3"><a href="#T19-en">T19. Read the social security portal and ask the CNSS about its login</a></li><li class="l3"><a href="#T20-en">T20. Validate the PACTE floors</a></li><li class="l3"><a href="#T21-en">T21. Follow-up studies</a></li><li class="l3"><a href="#T22-en">T22. Ask Afrobarometer about interviewer numbers, area codes and fieldwork</a></li></ol></details>
+<p>This page holds all the open work on the five papers and the thesis. The other pages describe what was done and its limits, and link here for what is missing. Task numbers are fixed, so they can be quoted in a message or a meeting.</p>
+<h2 id="en-1">Summary</h2>
+<p>"Before submission" means the paper or the thesis should not go out without it. "Strengthens" means useful but not blocking. "Future" means after the present drafts.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Work</th>
+<th>Concerns</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T1-en">To do T1</a></td>
+<td>Read the cited works in full</td>
+<td>All papers, thesis</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T2-en">To do T2</a></td>
+<td>Download the missing PDFs</td>
+<td>All papers, thesis</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T3-en">To do T3</a></td>
+<td>Obtain the texts still missing</td>
+<td>Paper 2, thesis</td>
+<td>Strengthens</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T4-en">To do T4</a></td>
+<td>Human check of the 89 weights and the legal quotations</td>
+<td>Paper 2</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T5-en">To do T5</a></td>
+<td>Human coding of the reviews of two apps</td>
+<td>Paper 5</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T6-en">To do T6</a></td>
+<td>Human coding of the portals and visit of the unread ones</td>
+<td>Paper 3</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T7-en">To do T7</a></td>
+<td>Human coding of 200 abstracts and 20 whole articles</td>
+<td>Paper 1</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T8-en">To do T8</a></td>
+<td>Ethics opinion on app reviews</td>
+<td>Paper 5</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T9-en">To do T9</a></td>
+<td>Legal opinion on the reading of the laws</td>
+<td>Paper 2, thesis</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T10-en">To do T10</a></td>
+<td>Supervisor review and the merger decision</td>
+<td>All papers, thesis</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T11-en">To do T11</a></td>
+<td>Doctoral school rules</td>
+<td>Thesis, choice of journals</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T12-en">To do T12</a></td>
+<td>Rewrite in your own words and declare the use of AI</td>
+<td>All papers, thesis</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T13-en">To do T13</a></td>
+<td>Fit each paper to its journal</td>
+<td>All papers</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T14-en">To do T14</a></td>
+<td>Confirm the journal figures</td>
+<td>All papers</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T15-en">To do T15</a></td>
+<td>Write the epistemology section</td>
+<td>Thesis</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T16-en">To do T16</a></td>
+<td>Compare PACTE with the main AI frameworks</td>
+<td>Thesis</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T17-en">To do T17</a></td>
+<td>Add the institutional pages</td>
+<td>Thesis</td>
+<td>Before submission</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T18-en">To do T18</a></td>
+<td>Add Arab Barometer and ANRT data</td>
+<td>Papers 4 and 5</td>
+<td>Strengthens</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T19-en">To do T19</a></td>
+<td>Read the social security portal and ask the CNSS about its login</td>
+<td>Papers 3 and 5, thesis</td>
+<td>Strengthens</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T20-en">To do T20</a></td>
+<td>Validate the PACTE floors</td>
+<td>Thesis</td>
+<td>Future</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T21-en">To do T21</a></td>
+<td>Follow-up studies</td>
+<td>Thesis, possible sixth paper</td>
+<td>Future</td>
+</tr>
+<tr>
+<td><a class="td" href="../plan/to-do.html#T22-en">To do T22</a></td>
+<td>Ask Afrobarometer about interviewer numbers, area codes and fieldwork</td>
+<td>Paper 4, thesis</td>
+<td>Before submission</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="en-2">A. Reading and documents</h2>
+<h3 id="T1-en">T1. Read the cited works in full</h3>
+<p><strong>What to do.</strong> Read the core papers in full and check each citation in its context. Start with the works cited without a held PDF (the list is in <a class="td" href="../plan/to-do.html#T2-en">To do T2</a>):</p>
+<ul>
+<li>the works on interviewers in Paper 4: two are not held, and the closest one on regression coefficients (<a href="https://doi.org/10.1093/jssam/smy007">10.1093/jssam/smy007</a>) was obtained late and read only in part;</li>
+<li>the five works of Paper 5 that are not held, listed in its section 7;</li>
+<li>the 2024 article on AI regulation in Morocco cited in Paper 2 (<a href="https://doi.org/10.21202/jdtl.2024.23">10.21202/jdtl.2024.23</a>), obtained late and read only in part;</li>
+<li>the 18 works added after the first internal review;</li>
+<li>the three earlier reviews that Paper 1 compares itself with, which are among these 18.</li>
+</ul>
+<p>Some reading is also missing from the library:</p>
+<ul>
+<li>for Paper 4, the wider literature on interviewer variance and on designs that assign interviewers at random, and the 2024 World Bank working paper on trust in Morocco;</li>
+<li>for Paper 5, work on digital identity and exclusion in developing countries;</li>
+<li>for Paper 3, work on link depth and on how visitors find pages. This gap is now partly filled: Kautto and Henttonen 2017 (<a href="https://doi.org/10.7577/ta.1968">10.7577/ta.1968</a>) and Masood et al. 2025 (<a href="https://doi.org/10.1145/3733802.3764046">10.1145/3733802.3764046</a>) have been added and read by an AI model. Glassey 2005 (<a href="https://doi.org/10.1300/j399v01n04_02">10.1300/j399v01n04_02</a>) has not been read and is no longer cited. DiMaggio and Powell 1983 (<a href="https://doi.org/10.2307/2095101">10.2307/2095101</a>) is cited but not held and not read in full.</li>
+</ul>
+<p><strong>Why.</strong> Most of these works were read only as abstracts, and some only by their title. The papers use them no further than that. You must be able to defend every citation.</p>
+<p><strong>Where.</strong> <a href="../state-of-the-art.html">State of the art</a>, <a href="../papers/paper-1-literature.html">Paper 1</a>, section 2.4, <a href="../papers/paper-2-policy.html">Paper 2</a>, section 1, <a href="../papers/paper-3-portals.html">Paper 3</a>, sections 2.3 and 2.4, <a href="../papers/paper-4-trust.html">Paper 4</a>, sections 2.2, 2.3 and 6, <a href="../papers/paper-5-citizen-voice.html">Paper 5</a>, sections 2 and 7, and the <a href="../thesis/thesis.html">thesis</a>.</p>
+<p><strong>Done when.</strong> Each cited work has been read in full and each claim attached to it has been checked.</p>
+<h3 id="T2-en">T2. Download the missing PDFs</h3>
+<p><strong>What to do.</strong> Download by hand the works that have no PDF in the library, beginning with those cited in the drafts. Use the free pages first, then IMIST with your own account.</p>
+<p>Three works cited in section 2.4 of Paper 1 are in open access and only need a download by hand: <a href="https://doi.org/10.1186/s12874-017-0459-5">10.1186/s12874-017-0459-5</a>, <a href="https://doi.org/10.1186/1471-2105-11-492">10.1186/1471-2105-11-492</a> and <a href="https://doi.org/10.1186/1471-2105-10-46">10.1186/1471-2105-10-46</a>.</p>
+<p><strong>Why.</strong> Some sites block programs, and the IMIST terms of use forbid automated downloads. Without the PDF, a citation cannot be checked in the text.</p>
+<p><strong>Where.</strong> <a href="../references/inventory.html">Inventory</a>.</p>
+<p><strong>Done when.</strong> Every cited work has a PDF, or a note says that no access was found.</p>
+<p><strong>Cited works without a PDF</strong></p>
+<ol><li><strong>Widlak &amp; Peeters (2020)</strong> · Administrative errors and the burden of correction and consequence: how information technology exacerbates the consequences of bureaucratic mistakes for citizens<br><span class="mu"><a href="https://doi.org/10.1504/ijeg.2020.106998">DOI</a> · cited in: State of the art, Paper 5, Thesis</span></li><li><strong>Barnes (2020)</strong> · “It Takes a While to Get Used to”: The Costs of Redeeming Public Benefits<br><span class="mu"><a href="https://doi.org/10.1093/jopart/muaa042">DOI</a> · cited in: Paper 5</span></li><li><strong>Peeters &amp; Widlak (2023)</strong> · Administrative exclusion in the infrastructure‐level bureaucracy: The case of the Dutch daycare benefit scandal<br><span class="mu"><a href="https://doi.org/10.1111/puar.13615">DOI</a> · cited in: State of the art, Paper 5</span></li><li><strong>Reagle (2022)</strong> · Disguising Reddit sources and the efficacy of ethical research<br><span class="mu"><a href="https://doi.org/10.1007/s10676-022-09663-w">DOI</a> · cited in: Paper 5</span></li><li><strong>Aamir et al. (2023)</strong> · Government Mobile Apps: Analysing Citizen Feedback via App Reviews<br><span class="mu"><a href="https://doi.org/10.1109/ASE56229.2023.00190">DOI</a> · cited in: Start here, Paper 5</span></li><li><strong>Behn (2003)</strong> · Why Measure Performance? Different Purposes Require Different Measures<br><span class="mu"><a href="https://doi.org/10.1111/1540-6210.00322">DOI</a> · cited in: Thesis</span></li><li><strong>Benstead (2013)</strong> · Effects of Interviewer–Respondent Gender Interaction on Attitudes toward Women and Politics: Findings from Morocco<br><span class="mu"><a href="https://doi.org/10.1093/ijpor/edt024">DOI</a> · cited in: Paper 4</span></li><li><strong>West &amp; Blom (2016)</strong> · Explaining Interviewer Effects: A Research Synthesis<br><span class="mu"><a href="https://doi.org/10.1093/jssam/smw024">DOI</a> · cited in: Start here, State of the art, Paper 4, Thesis</span></li><li><strong>Li et al. (2017)</strong> · A scoping review of comparisons between abstracts and full reports in primary biomedical research<br><span class="mu"><a href="https://doi.org/10.1186/s12874-017-0459-5">DOI</a> · cited in: Paper 1</span></li><li><strong>Cohen et al. (2010)</strong> · The structural and content aspects of abstracts versus bodies of full text journal articles are different<br><span class="mu"><a href="https://doi.org/10.1186/1471-2105-11-492">DOI</a> · cited in: Paper 1</span></li><li><strong>Lin (2009)</strong> · Is searching full text more effective than searching abstracts?<br><span class="mu"><a href="https://doi.org/10.1186/1471-2105-10-46">DOI</a> · cited in: Paper 1</span></li><li><strong>DiMaggio &amp; Powell (1983)</strong> · The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields<br><span class="mu"><a href="https://doi.org/10.2307/2095101">DOI</a> · cited in: Paper 3</span></li></ol>
+<p><strong>Download list with links</strong></p>
+<div class="todo"><p class="note">Just save them in your Downloads folder: they are imported from there. In each group, papers cited in your drafts come first.</p><h4>4. No access found (19)</h4><p class="mu">Ask the author or your university library.</p><ol><li><strong>West &amp; Blom (2016)</strong> · Explaining Interviewer Effects: A Research Synthesis<br><span class="mu"><a href="https://doi.org/10.1093/jssam/smw024">DOI</a> · cited in: Start here, State of the art, Paper 4, Thesis</span></li><li><strong>Widlak &amp; Peeters (2020)</strong> · Administrative errors and the burden of correction and consequence: how information technology exacerbates the consequences of bureaucratic mistakes for citizens<br><span class="mu"><a href="https://doi.org/10.1504/ijeg.2020.106998">DOI</a> · cited in: State of the art, Paper 5, Thesis</span></li><li><strong>Peeters &amp; Widlak (2023)</strong> · Administrative exclusion in the infrastructure‐level bureaucracy: The case of the Dutch daycare benefit scandal<br><span class="mu"><a href="https://doi.org/10.1111/puar.13615">DOI</a> · cited in: State of the art, Paper 5</span></li><li><strong>Aamir et al. (2023)</strong> · Government Mobile Apps: Analysing Citizen Feedback via App Reviews<br><span class="mu"><a href="https://doi.org/10.1109/ASE56229.2023.00190">DOI</a> · cited in: Start here, Paper 5</span></li><li><strong>DiMaggio &amp; Powell (1983)</strong> · The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields<br><span class="mu"><a href="https://doi.org/10.2307/2095101">DOI</a> · cited in: Paper 3</span></li><li><strong>Behn (2003)</strong> · Why Measure Performance? Different Purposes Require Different Measures<br><span class="mu"><a href="https://doi.org/10.1111/1540-6210.00322">DOI</a> · cited in: Thesis</span></li><li><strong>Barnes (2020)</strong> · “It Takes a While to Get Used to”: The Costs of Redeeming Public Benefits<br><span class="mu"><a href="https://doi.org/10.1093/jopart/muaa042">DOI</a> · cited in: Paper 5</span></li><li><strong>Cohen et al. (2010)</strong> · The structural and content aspects of abstracts versus bodies of full text journal articles are different<br><span class="mu"><a href="https://doi.org/10.1186/1471-2105-11-492">DOI</a> · cited in: Paper 1</span></li><li><strong>Li et al. (2017)</strong> · A scoping review of comparisons between abstracts and full reports in primary biomedical research<br><span class="mu"><a href="https://doi.org/10.1186/s12874-017-0459-5">DOI</a> · cited in: Paper 1</span></li><li><strong>Benstead (2013)</strong> · Effects of Interviewer–Respondent Gender Interaction on Attitudes toward Women and Politics: Findings from Morocco<br><span class="mu"><a href="https://doi.org/10.1093/ijpor/edt024">DOI</a> · cited in: Paper 4</span></li><li><strong>Reagle (2022)</strong> · Disguising Reddit sources and the efficacy of ethical research<br><span class="mu"><a href="https://doi.org/10.1007/s10676-022-09663-w">DOI</a> · cited in: Paper 5</span></li><li><strong>Lin (2009)</strong> · Is searching full text more effective than searching abstracts?<br><span class="mu"><a href="https://doi.org/10.1186/1471-2105-10-46">DOI</a> · cited in: Paper 1</span></li><li><strong>Janssen &amp; Kuk (2016)</strong> · The challenges and limits of big data algorithms in technocratic governance<br><span class="mu"><a href="https://doi.org/10.1016/j.giq.2016.08.011">DOI</a></span></li><li><strong>Aoki (2020)</strong> · An experimental study of public trust in AI chatbots in the public sector<br><span class="mu"><a href="https://doi.org/10.1016/j.giq.2020.101490">DOI</a></span></li><li><strong>Gong et al. (2020)</strong> · Towards a comprehensive understanding of digital transformation in government: Analysis of flexibility and enterprise architecture<br><span class="mu"><a href="https://doi.org/10.1016/j.giq.2020.101487">DOI</a></span></li><li><strong>Wirtz et al. (2022)</strong> · Governance of artificial intelligence: A risk and guideline-based integrative framework<br><span class="mu"><a href="https://doi.org/10.1016/j.giq.2022.101685">DOI</a></span></li><li><strong>Oubibi et al. (2022)</strong> · The Challenges and Opportunities for Developing the Use of Data and Artificial Intelligence (AI) in North Africa: Case of Morocco<br><span class="mu"><a href="https://doi.org/10.1007/978-3-031-02447-4_9">DOI</a></span></li><li><strong>Glassey (2005)</strong> · A Proximity Indicator for e-Government<br><span class="mu"><a href="https://doi.org/10.1300/j399v01n04_02">DOI</a></span></li><li><strong>Barodi &amp; Lalaoui (2023)</strong> · Moroccan Public Administration in the Era of Artificial Intelligence: What Challenges to Overcome?<br><span class="mu"><a href="https://doi.org/10.1109/icoa58279.2023.10308838">DOI</a></span></li></ol></div>
+<h3 id="T3-en">T3. Obtain the texts still missing</h3>
+<p><strong>Already held and read by an AI model.</strong> The laws and decrees on the household score, Law 09-08 and its implementing decree, the statute of Law 31-13, Law 03-01 on reasons, Law 41-90 on administrative courts, Law 01-22 on credit bureaus, Law 41-26 amending Law 58-23, Laws 59-23 and 60-22, the Constitution, and CNDP decisions D-120, D-126, D-188 and D-195 of 2020 and 480-AU-2013. The <a href="../papers/supplement-2.html">supplement</a> of Paper 2 lists the 46 texts searched.</p>
+<p><strong>What to do.</strong> Find or request, for Paper 2:</p>
+<ul>
+<li>the procedures manual of the social registry, provided for by Law 72-18, and any technical note on how the weights were estimated;</li>
+<li>any impact assessment made for the household score;</li>
+<li>the text of Convention 108 of the Council of Europe;</li>
+<li>court decisions. Our search of 26 December 2026 found no judgment on the score, but this is weak evidence: some sites refused access or required a login. A person with access to court databases must repeat it. The terms used are in the supplement.</li>
+</ul>
+<p>For the thesis and the general context:</p>
+<ul>
+<li>UNESCO's readiness report on Morocco;</li>
+<li>the official Digital Morocco 2030 text;</li>
+<li>the 2026 United Nations e-government survey, to check the 89th place reported by the press.</li>
+</ul>
+<p><strong>Why.</strong> Paper 2 says that no text <em>held</em> requires an account to come with the score. One law, manual or judgment among the missing texts could change this result. For the other documents, the drafts rely on secondary sources.</p>
+<p><strong>Where.</strong> <a href="../papers/paper-2-policy.html">Paper 2</a>, sections 3.4, 6.4 and 9, the <a href="../thesis/thesis.html">thesis</a>, general introduction, section 3.2 and limits, and the <a href="research-plan.html">research plan</a>, section 4.</p>
+<p><strong>Done when.</strong> Each document has been read, the search script (<code>scripts/p2_crossref.py</code>) has been run again on the new texts, and the passages that depend on them are updated, or their absence remains stated.</p>
+<h2 id="en-6">B. Human coding and checks</h2>
+<h3 id="T4-en">T4. Human check of the 89 weights and the legal quotations</h3>
+<p><strong>What to do.</strong> The checklist and the sheets are ready in the folder <code>review/human_coding/paper2</code>.</p>
+<ol>
+<li><strong>The weights.</strong> One person who reads French opens the annexes of Decree 2-21-582, which are images, and writes the 89 values without looking at the AI column. Then compare. If a value differs, correct it, run <code>scripts/p2_score.py</code> again and update the tables, the box and the chart.</li>
+<li><strong>The conventions.</strong> Ask the registry agency or a statistician to confirm them: spending in dirhams a year, yes counted 1 and no 0, a dash read as zero, the health cover line, the two room lines in the countryside, and a score equal to the threshold.</li>
+<li><strong>The legal quotations and readings.</strong> A person trained in Moroccan law who reads Arabic checks the 43 rows of the legal sheet: first the quotation, letter by letter, then the reading. The questions that need an opinion are in <a class="td" href="../plan/to-do.html#T9-en">To do T9</a>.</li>
+</ol>
+<p>The earlier task, double coding of ten texts on nine principles, no longer supports the article. Its grid is kept in the <a href="../papers/supplement-2.html">supplement</a>. Two people should code it again only if the thesis uses its scores. In that case, Law 31-13 must be coded from its statute and not from the guide.</p>
+<p><strong>Why.</strong> Two AI models transcribed the annexes separately and agree on all 89 values, but they may share an error. Every score in Paper 2 depends on these values. The quotations, the translations from Arabic and French and the readings have not been checked by a person either.</p>
+<p><strong>Where.</strong> <a href="../papers/paper-2-policy.html">Paper 2</a>, sections 3.3, 4 and 5, the <a href="../papers/supplement-2.html">supplement</a>, and the <a href="../thesis/thesis.html">thesis</a>, sections 2.4, 3.2 and 3.6.</p>
+<p><strong>Done when.</strong> Both sheets are complete, every difference is settled in the source, and the calculations and the text agree with the corrected values.</p>
+<h3 id="T5-en">T5. Human coding of the app reviews</h3>
+<p><strong>What to do.</strong> Obtain the ethics opinion first (<a class="td" href="../plan/to-do.html#T8-en">To do T8</a>). The sheets must not be sent before that.</p>
+<p>The kit is ready in the folder <code>review/human_coding/paper5</code>. It holds the words of private people and must never be published or put on a shared drive open to others. Its codebook has two layers:</p>
+<ol>
+<li><strong>Source:</strong> what makes it difficult? Requirement, complexity or failure. For a failure, the coder also says whether it concerns the <em>entrance</em>.</li>
+<li><strong>Cost:</strong> what does the person say they bear? Learning, compliance, psychological cost or exclusion.</li>
+</ol>
+<p>Two people code separately the 337 negative reviews: 120 of the social security app and all 157 of the identity app from July 2025, and 60 from later months. Send each person only their own sheet and one codebook. When both have finished, and before they discuss, run <code>scripts/p5_human_agreement.py</code>. It compares the two people, then the AI with each of them. Some codes will no longer match the published ones, so the tables of Paper 5 must be redone.</p>
+<p>A person should also read the 530 reviews of the identity app that were searched for signs of dependence on another service, and check the theme dictionary.</p>
+<p><strong>Why.</strong> All coders were machines, and most sets were read in one AI pass only. The present codes mix sources and costs. The wider reading of the 530 gives a weak signal, which needs human judgement. The blinding of the human coders will be partial, because many reviews name the app. The percentages stay provisional until then.</p>
+<p><strong>Where.</strong> <a href="../papers/paper-5-citizen-voice.html">Paper 5</a>, sections 4.3, 5.2, 5.4 and 7, and the <a href="../thesis/thesis.html">thesis</a>, sections 2.4 and 3.5.</p>
+<p><strong>Done when.</strong> Human agreement is reported for each code in both apps, and the percentages are confirmed or corrected.</p>
+<h3 id="T6-en">T6. Human coding of the portals and visit of the unread ones</h3>
+<p><strong>What to do.</strong></p>
+<ol>
+<li><strong>Code the portals.</strong> Two people code separately the 69 portals of Paper 3, without seeing the AI codes. For each portal and each of the three rights, they answer five questions with yes or no: what, where, how, when and then. Every yes carries a passage copied from the page. A new kit for these five steps is ready. It holds the rules, based on the codebook in <code>data/processed/p3_codebook5.txt</code>, two empty sheets and the full stored pages, which the AI models read only in part when they were long. It must not be published. The older kit, on distance and on the content of privacy texts, is no longer used. Both people must read French and Arabic. When both have finished, run <code>scripts/p3_human_agreement5.py</code>. If time is short, they code the first 35 portals, whose order is random, and the paper says so.</li>
+<li><strong>Visit the unread portals.</strong> Of the 99 institutions of the register, 25 have a site that is still unread. They include ten of the 23 in the government group. Open each one in an ordinary browser, code it with the same rules and note the date. They are listed in <code>data/processed/p3_frame5_status.csv</code>. Do not try to get round a refusal.</li>
+<li><strong>Complete the register.</strong> Look for a site for the five constitutional bodies where we found none, and check the regulators and the service portals against an official list if there is one.</li>
+</ol>
+<p>One point for information. The stored home page of the national archives portal (archivesdumaroc.ma), captured on 26 December 2026, contains hidden links to gambling sites. They appear to have been added by a third party. The author may wish to inform the institution. We did not follow these links.</p>
+<p><strong>Why.</strong> AI models of one family gave all the codes. Two of them agree on 1,016 of 1,035 judgements (98%), but kappa falls to 0.65 and 0.55 for "when" and "then" in complaint texts, and models of one family can share errors. The unread portals could also move the results. The share of the register with an actionable text lies between 4% and 29% for personal data, 11% and 36% for complaints, and 12% and 37% for access to information.</p>
+<p><strong>Where.</strong> <a href="../papers/paper-3-portals.html">Paper 3</a>, sections 4.1, 4.3, 5 and 7, its <a href="../papers/supplement-3.html">supplement</a>, and the <a href="../thesis/thesis.html">thesis</a>, sections 3.3 and 5.1.</p>
+<p><strong>Done when.</strong> Human agreement is reported, each code is confirmed or corrected, the unread portals are coded or their refusal is noted, and the tables are updated.</p>
+<h3 id="T7-en">T7. Human coding of 200 abstracts and 20 whole articles</h3>
+<p><strong>What to do.</strong> The kit is ready in the folder <code>review/human_coding/paper1</code>, with a codebook in English and French. It must not be published. Two people code the same material, alone and without seeing any AI code:</p>
+<ol>
+<li><strong>200 abstracts</strong> that hold both ethics and performance words.</li>
+<li><strong>20 whole articles</strong>, drawn at random from the 80 read by the AI. The sheet gives the DOI and an address, not the text.</li>
+</ol>
+<p>For each text they give the highest step of the ladder that it reaches: risk named, trade-off named, call for balance, or aims weighed. For articles they also say whether the authors speak for themselves, and whether the passage is a main point or made in passing.</p>
+<p>The kit estimates 7 to 14 hours for each person for the abstracts, and about 20 hours for the articles. If time is short, code the articles first, and half of the abstracts. A next step, if possible, is to add the other articles that weigh, and 30 to 40 articles from higher-level journals obtained through a library.</p>
+<p>A person should also check a sample of the works kept and excluded by the screen.</p>
+<p><strong>Why.</strong> AI models of one provider did all the reading. On the abstracts, the two blind readers agree fairly well (kappa 0.75). On articles that weigh the aims they do not: among 40 articles read twice, the first found 7 and the second 3. The central share, about 5 to 20%, is therefore uncertain. Articles were also read through selected passages, not in full.</p>
+<p><strong>Where.</strong> <a href="../papers/paper-1-literature.html">Paper 1</a>, sections 3.3 to 3.6, 4.2, 4.3 and 6, its <a href="../papers/supplement-1.html">supplement</a>, and the <a href="../thesis/thesis.html">thesis</a>, sections 2.4 and 3.1.</p>
+<p><strong>Done when.</strong> Agreement between the two people is reported for each level, the shares are updated with their intervals, and the title still fits the result.</p>
+<h2 id="en-11">C. Opinions and rules</h2>
+<h3 id="T8-en">T8. Ethics opinion on app reviews</h3>
+<p><strong>What to do.</strong> Ask UM5 for an opinion on the use of public app reviews. Describe the safeguards already in place: author names discarded at collection, reviews paraphrased, none quoted in Paper 5, account names and links masked in the coding sheets. Ask also whether two people may read the texts in order to code them, and whether the stored texts may be kept or shared.</p>
+<p><strong>Why.</strong> The reviews are public, but their authors did not agree to be studied, and a quoted text can sometimes be traced. The human coding of <a class="td" href="../plan/to-do.html#T5-en">To do T5</a> cannot start before this opinion, because the sheets contain the texts.</p>
+<p><strong>Where.</strong> <a href="../papers/paper-5-citizen-voice.html">Paper 5</a>, section 4.5, and the <a href="../thesis/thesis.html">thesis</a>, section 2.4.</p>
+<p><strong>Done when.</strong> The opinion has been received and is mentioned in Paper 5 and in the thesis.</p>
+<h3 id="T9-en">T9. Legal opinion on the reading of the laws</h3>
+<p><strong>What to do.</strong> Put these questions to a lawyer:</p>
+<ol>
+<li><strong>Scope.</strong> Law 09-08 excludes data collected under specific legislation (Article 2(4)). Does this exclusion cover the social registers? If not, do Articles 7(b), 7(c) and 8 apply in full, and do they reach the contribution of each value to the score?</li>
+<li><strong>Reference back.</strong> Law 72-18 refers to the protection of personal data (Articles 3, 20 and 43). Does this bring in Article 11 of Law 09-08 as well? Do the rights follow the score when another body uses it?</li>
+<li><strong>Article 11.</strong> Does it reach a refusal based on the household score? Is the score only a preparatory step, or the sole basis? Does it define a profile or an aspect of personality?</li>
+<li><strong>Prior authorisation.</strong> Was an authorisation from the CNDP needed for the registers (Article 12)?</li>
+<li><strong>Reasons.</strong> Under Laws 03-01 and 55-19, is "score above the threshold" a sufficient reason, or must the values behind the score be given? Is the end of support a withdrawal of a right under Law 03-01, Article 2(d)?</li>
+<li><strong>Blocked application.</strong> When the platform does not let a person finish, is this a refusal, an implicit refusal or nothing in law? Which remedy exists?</li>
+<li><strong>The formula.</strong> Can a household question the formula, years after its publication, when it contests an individual refusal?</li>
+<li><strong>Other members.</strong> Can the person who declares the household obtain the data of the other adults without a mandate from each of them?</li>
+<li><strong>What we missed.</strong> Is there a judgment, a circular or a later text on these points? Have the implementing texts of Law 01-22 on credit bureaus been published?</li>
+</ol>
+<p><strong>Why.</strong> These readings are our interpretation, made with an AI model. The central claim of Paper 2, the argument on blocked applications and several recommendations rest on them. If general law already gives a full account, the claim becomes narrower. The sheet of 43 quotations and readings (<a class="td" href="../plan/to-do.html#T4-en">To do T4</a>) can be given to the same person.</p>
+<p><strong>Where.</strong> <a href="../papers/paper-2-policy.html">Paper 2</a>, sections 5.2, 5.3, 6, 8.4 and 9, and the <a href="../thesis/thesis.html">thesis</a>, sections 3.2, 3.6 and 4.2 and chapter 6.</p>
+<p><strong>Done when.</strong> The opinion has been received and the wording of both texts agrees with it.</p>
+<h3 id="T10-en">T10. Supervisor review and the merger decision</h3>
+<p><strong>What to do.</strong> Have the five papers and the thesis reviewed by the supervisor. Decide together whether a merger of Papers 2 and 3 still makes sense.</p>
+<p><strong>Why.</strong> So far only AI agents have played the reviewers. They do not replace people. One of them recommended the merger when the papers were short and close to each other. Paper 2 is now about the household score and Paper 3 about what portals tell citizens who want to use their rights, so they have much less in common. The decision belongs to you and your supervisor.</p>
+<p><strong>Where.</strong> All five papers, the <a href="../thesis/thesis.html">thesis</a>, and the <a href="submission-plan.html">submission plan</a>, section 2.</p>
+<p><strong>Done when.</strong> Each text has been returned with comments and the merger is decided.</p>
+<h3 id="T11-en">T11. Doctoral school rules</h3>
+<p><strong>What to do.</strong> Ask the doctoral school whether Scopus, a quartile or a FNEGE rank is required, and how many papers must be accepted.</p>
+<p><strong>Why.</strong> The answer may change the choice of journals and the order of submission.</p>
+<p><strong>Where.</strong> <a href="submission-plan.html">Submission plan</a>, sections 2 to 4.</p>
+<p><strong>Done when.</strong> The rules are known from the school and the submission plan has been checked against them.</p>
+<h2 id="en-16">D. Writing and submission</h2>
+<h3 id="T12-en">T12. Rewrite in your own words and declare the use of AI</h3>
+<p><strong>What to do.</strong> Rewrite each draft yourself. Then declare the use of AI under the rules of UM5 and of the chosen journal.</p>
+<p><strong>Why.</strong> An AI model wrote these drafts, coded data and acted as reviewer. No publisher we checked accepts AI as an author, and most ask for a declaration. Emerald forbids AI-drafted text, according to a search extract of its policy. You must be able to defend every sentence and every code.</p>
+<p><strong>Where.</strong> All five papers, the <a href="../thesis/thesis.html">thesis</a>, and the <a href="submission-plan.html">submission plan</a>, section 1.</p>
+<p><strong>Done when.</strong> The text is yours and the declaration is included in each submission and in the thesis.</p>
+<h3 id="T13-en">T13. Fit each paper to its journal</h3>
+<p><strong>What to do.</strong> Rewrite each paper in your own words (<a class="td" href="../plan/to-do.html#T12-en">To do T12</a>) and, in doing so, fit it to the rules of the chosen journal: word limit, abstract, headings, reference style, number of tables, anonymous version. Move detail to an appendix or a supplement if needed. Check whether tables and references count in the limit. For Paper 3, the codes and the scripts could be deposited in an open archive before submission. The stored pages must stay out of it, because they can contain names.</p>
+<p><strong>Why.</strong> Length has been reached: the papers run from about 6,700 to 8,400 words in English, tables included, without references. Each also has a supplement. The limits we found are 10,000 words for <em>AI &amp; Society</em>, 9,000 for <em>Int. Review of Administrative Sciences</em> and 7,500 to 12,000 for <em>JeDEM</em>. <em>Data &amp; Policy</em> asks for about 8,000 words, references excluded. We found none for the other journals. <em>JeDEM</em> counts references in its limit, so Papers 1, 3 and 5 should reach its minimum with their reference lists: check in its template.</p>
+<p><strong>Where.</strong> All five papers. The lengths we found are in the <a href="submission-plan.html">submission plan</a>, section 3.</p>
+<p><strong>Done when.</strong> Each paper meets every formal rule of its first-choice journal and is written in your own words. This depends on <a class="td" href="../plan/to-do.html#T1-en">To do T1</a> and <a class="td" href="../plan/to-do.html#T14-en">To do T14</a>.</p>
+<h3 id="T14-en">T14. Confirm the journal figures</h3>
+<p><strong>What to do.</strong> Open the page of each journal and confirm the figures marked †, the length, and the free subscription route. Check the title in Scopus Sources on the day you submit.</p>
+<p><strong>Why.</strong> Several publisher sites block automated reading. The figures marked † were seen only in search extracts, and journal lists change.</p>
+<p><strong>Where.</strong> <a href="submission-plan.html">Submission plan</a>, sections 1 and 3.</p>
+<p><strong>Done when.</strong> No figure used for the chosen journal still carries the † mark, and the absence of a fee is confirmed.</p>
+<h2 id="en-20">E. Completing the thesis</h2>
+<h3 id="T15-en">T15. Write the epistemology section</h3>
+<p><strong>What to do.</strong> Develop the research position in full: what pragmatism means here, why the reasoning is abductive, and how the PACTE model is built from the findings. Support it with authors you have read.</p>
+<p><strong>Why.</strong> The thesis states its position in a few paragraphs and cites no author for it.</p>
+<p><strong>Where.</strong> <a href="../thesis/thesis.html">Thesis</a>, section 2.1.</p>
+<p><strong>Done when.</strong> The section stands on its own, with sources, and also explains how far the five studies can support each other, since AI models coded several of them.</p>
+<h3 id="T16-en">T16. Compare PACTE with the main AI frameworks</h3>
+<p><strong>What to do.</strong> Compare the five PACTE dimensions with the UNESCO recommendation, the European AI Act and algorithmic impact assessments.</p>
+<p><strong>Why.</strong> PACTE has been compared with only two frameworks. Contestation and privacy are already standard principles in AI ethics, so the comparison must show what PACTE really adds.</p>
+<p><strong>Where.</strong> <a href="../thesis/thesis.html">Thesis</a>, chapter 5, table "What PACTE adds to existing models".</p>
+<p><strong>Done when.</strong> The comparison table covers these frameworks, and the claim of originality is adjusted to the result.</p>
+<h3 id="T17-en">T17. Add the institutional pages</h3>
+<p><strong>What to do.</strong> Add the author, supervisor and institutional pages to the thesis, in the form the doctoral school requires.</p>
+<p><strong>Why.</strong> The working version does not contain them.</p>
+<p><strong>Where.</strong> <a href="../thesis/thesis.html">Thesis</a>, opening pages.</p>
+<p><strong>Done when.</strong> The pages are complete and follow the rules obtained in <a class="td" href="../plan/to-do.html#T11-en">To do T11</a>.</p>
+<h2 id="en-24">F. Stronger evidence and next studies</h2>
+<h3 id="T18-en">T18. Add Arab Barometer and ANRT data</h3>
+<p><strong>What to do.</strong> Register with Arab Barometer and add its Moroccan waves to Paper 4 as a robustness check. First check whether its files identify the interviewer: without this, the main test of Paper 4 cannot be repeated. Obtain the published tables of the ANRT household ICT survey for Papers 4 and 5.</p>
+<p><strong>Why.</strong> The Arab Barometer form asks for personal details, so only you can fill it in. The ANRT site did not respond.</p>
+<p><strong>Where.</strong> <a href="../papers/paper-4-trust.html">Paper 4</a>, <a href="../papers/paper-5-citizen-voice.html">Paper 5</a>, and the <a href="research-plan.html">research plan</a>, section 4.</p>
+<p><strong>Done when.</strong> The added results are reported, including any that contradict the current ones.</p>
+<h3 id="T19-en">T19. Read the social security portal and ask the CNSS about its login</h3>
+<p><strong>What to do.</strong></p>
+<ol>
+<li><strong>The portal.</strong> Visit the portal of the social security fund (CNSS) once it is back in service, and code it up to two clicks with the five-step codebook of Paper 3.</li>
+<li><strong>The login.</strong> Write to the CNSS and ask for dates and official notices. When did the one-time code enter the <em>Ma CNSS</em> app? When did the identity login become compulsory in the app and on Damancom, the portal for employers? How long did each code last? Did the web portal for insured people stay open in July 2025?</li>
+</ol>
+<p><strong>Why.</strong> The portal was under maintenance when we collected the pages, and it belongs to none of the groups of the register. The main case of Paper 5 therefore has no portal data. Paper 5 also dates the code in the app from the first review that mentions it, on 21 July 2025. The true date may be earlier. We hold no official notice, and the press sources disagree on how long the code was to last.</p>
+<p><strong>Where.</strong> <a href="../thesis/thesis.html">Thesis</a>, section 5.2, <a href="../papers/paper-3-portals.html">Paper 3</a>, section 7, and <a href="../papers/paper-5-citizen-voice.html">Paper 5</a>, sections 3, 5.1 and 7.</p>
+<p><strong>Done when.</strong> The rights shown on the portal are recorded with the date of the visit, and the timeline of Paper 5 uses the dates given by the CNSS, or says that no answer came.</p>
+<h3 id="T20-en">T20. Validate the PACTE floors</h3>
+<p><strong>What to do.</strong> Apply PACTE to one service, with its managers and users, and test whether the floors make sense to them. Complete the legal basis of the equity floor. The household score is a good candidate, because its rule is public.</p>
+<p><strong>Why.</strong> PACTE has been illustrated from outside, never tested in an administration. Until its floors are validated, it gives a profile and not a verdict.</p>
+<p><strong>Where.</strong> <a href="../thesis/thesis.html">Thesis</a>, sections 5.1 and 5.4.</p>
+<p><strong>Done when.</strong> The floors are confirmed or revised after a real application.</p>
+<h3 id="T21-en">T21. Follow-up studies</h3>
+<p><strong>What to do.</strong> Choose among the studies that the thesis and the papers suggest:</p>
+<ul>
+<li>how households experience the score and its revision, and what happens to blocked applicants;</li>
+<li>whether people use the right of access to their data, and whether an account attached to the score changes anything (Paper 2);</li>
+<li>whether four sentences on how, when and then help people write a complete request, and where web teams get the text of their pages (Paper 3);</li>
+<li>complaints on other services that adopted the identity app, optional or compulsory (Paper 5);</li>
+<li>interviews with officials and users;</li>
+<li>a portal audit repeated every year.</li>
+</ul>
+<p><strong>Why.</strong> The present studies see texts, displays and perceptions, not the inside of a system or the behaviour of citizens. The household score is no longer a subject for a sixth paper only: Paper 2 now treats its texts and its formula. What remains is its practice.</p>
+<p><strong>Where.</strong> <a href="../thesis/thesis.html">Thesis</a>, section 3.6 and the future research section, <a href="../papers/paper-2-policy.html">Paper 2</a>, section 9, <a href="../papers/paper-3-portals.html">Paper 3</a>, section 7, and <a href="../papers/paper-5-citizen-voice.html">Paper 5</a>, section 7.</p>
+<p><strong>Done when.</strong> One study has been chosen with the supervisor and has its own plan.</p>
+<h3 id="T22-en">T22. Ask Afrobarometer about interviewer numbers, area codes and fieldwork</h3>
+<p><strong>What to do.</strong> Write to Afrobarometer and its Moroccan partner about the six rounds used: 2013, 2015, 2018, 2021, 2022 and 2024. Ask first:</p>
+<ul>
+<li><strong>whether each interviewer number of the 2015 round stands for one person.</strong> In that round, the ratings that interviewers give alone at the end of the interview hardly resemble each other within a number, unlike in the other rounds.</li>
+</ul>
+<p>Ask also for:</p>
+<ul>
+<li>the sampling-area code of each interview;</li>
+<li>the rules used to assign interviewers to areas and households;</li>
+<li>how households and respondents were selected;</li>
+<li>how teams were formed, and whether colleagues always worked in the same places;</li>
+<li>how answers were recorded and checked, and what changed in fieldwork from one round to the next;</li>
+<li>the questionnaires in the languages used, above all that of 2013, where the question on difficulty was put differently.</li>
+</ul>
+<p><strong>Why.</strong> The answer on 2015 decides how to read the main result of Paper 4. For documents and the local council, the association falls by 4.6 points with all six rounds and by 7.1 without 2015. If the number does not stand for one person, that round cannot show an interviewer effect. The public files give no area code either, so the areas had to be rebuilt from region, residence, interview date and recorded local facts. The rules would help to tell whether interviewers asked differently or reached different households. This is a question of method, not a suspicion.</p>
+<p><strong>Where.</strong> <a href="../papers/paper-4-trust.html">Paper 4</a>, sections 3.1, 3.3, 4.1, 4.3, 5 and 6, and the <a href="../thesis/thesis.html">thesis</a>, section 3.4.</p>
+<p><strong>Done when.</strong> The analysis has been run again with the real codes and the answer on 2015, or the refusal is reported in the paper.</p><div class="pn"><a href="../plan/submission-plan.html">← Submission</a><a href="../plan/model-papers.html">Models →</a></div></article></main><script>const h=document.documentElement;function L(l){h.dataset.l=l;h.lang=l;try{localStorage.setItem("l",l)}catch(e){}document.getElementById("t").textContent=l=="fr"?"English":"Français"}
+const V=()=>{const e=document.getElementById(location.hash.slice(1));if(!e)return;const a=e.closest("[data-lang]");if(a&&a.dataset.lang!=h.dataset.l)L(a.dataset.lang);e.scrollIntoView()};
+let l=new URLSearchParams(location.search).get("lang");try{l=l||localStorage.getItem("l")}catch(e){}L(l=="en"?"en":"fr");document.getElementById("t").onclick=()=>L(h.dataset.l=="fr"?"en":"fr");
+let z=100;try{z=+localStorage.getItem("z")||100}catch(e){}const Z=()=>{document.querySelector("main").style.fontSize=z+"%"};Z();document.getElementById("a").onclick=()=>{z=z>=130?90:z+10;Z();try{localStorage.setItem("z",z)}catch(e){}};
+const pg=document.getElementById("pg");addEventListener("scroll",()=>{pg.style.width=100*scrollY/Math.max(1,h.scrollHeight-innerHeight)+"%"},{passive:true});
+const on=document.querySelector("nav .on"),ln=document.querySelector("nav .ln");if(on&&ln)ln.scrollLeft=on.offsetLeft-ln.offsetLeft-60;V();addEventListener("hashchange",V)</script></body></html>
